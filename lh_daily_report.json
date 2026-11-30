@@ -1,142 +1,142 @@
 {
-    "update_time": "2026-11-29 09:00",
+    "update_time": "2026-11-30 09:00",
     "summary": "오늘 오전 09:00 기준 총 35건의 방대한 LH 관련 최신 언론 보도를 심층 마이닝하여 8대 전략 분석 프레임워크 전체에 자동 반영했습니다.",
     "opportunities": [
-        "<b>[금일 보도 기회]</b> LH, 영주귀국 사할린 동포 140세대에 임대주택 공급 - 뉴시스 등 핵심 주택공급 및 브랜드 고급화 정책 가시화",
-        "<b>[금융·사업 기회]</b> LH, 남양주 왕숙2, 수원 당수 등 올 하반기 공공주택 9000가구 민간참여 공모 - 스마트투데이 통한 민간 건설사 참여 유인 및 공급 속도 제고",
+        "<b>[금일 보도 기회]</b> 매년 분당신도시 하나씩 짓는다…LH, 5년간 182조 규모 공공주택 발주 - 매일경제 등 핵심 주택공급 및 브랜드 고급화 정책 가시화",
+        "<b>[금융·사업 기회]</b> LH, 1기 신도시 선도지구 군포 산본 11구역 시공자 선정 착수 - 연합뉴스 통한 민간 건설사 참여 유인 및 공급 속도 제고",
         "<b>[기존 핵심 기회]</b> '9·7 주택공급 확대방안' 직접시행 전환 및 베트남 스마트시티 수출 본격화"
     ],
     "threats": [
-        "<b>[현안·갈등 요인]</b> 임대말소 아파트 퇴로 열리나…LH에 팔면 양도세 최대 2억 감면 추진 - 조세일보 등 지자체·지역주민 요구사항 급증에 따른 사업 조율 부담",
+        "<b>[현안·갈등 요인]</b> LH, 영주귀국 사할린 동포 140세대에 임대주택 지원 - 천지일보 등 지자체·지역주민 요구사항 급증에 따른 사업 조율 부담",
         "<b>[재무 건전성 압박]</b> 부채 173.7조 원(230.8%) 돌파 및 2030년 372.8조 원 전망에 따른 재정 부담",
         "<b>[조직·원가 리스크]</b> '9·3 기능개혁안' 노사 갈등 및 원자재가 상승에 따른 공사비 증액 압박"
     ],
     "pest": {
-        "p": "<span class='px-2 py-0.5 bg-blue-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>LH, 영주귀국 사할린 동포 140세대에 임대주택 공급 - 뉴시스</b> 관련 정부·지자체 주택공급 정책 기조 및 공공성 강화 요구 반영",
-        "e": "<span class='px-2 py-0.5 bg-emerald-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>LH, 남양주 왕숙2, 수원 당수 등 올 하반기 공공주택 9000가구 민간참여 공모 - 스마트투데이</b> 등 부동산 PF·금리 여건 변화에 대응한 금융지원 및 사업비 조달 이슈 부각",
-        "s": "<span class='px-2 py-0.5 bg-orange-500 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>임대말소 아파트 퇴로 열리나…LH에 팔면 양도세 최대 2억 감면 추진 - 조세일보</b> 등 입주민·지역사회의 정주여건 개선 및 공공주택 이미지 쇄신 요구 증대",
-        "t": "<span class='px-2 py-0.5 bg-purple-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>LH, 고국 돌아온 사할린 동포 140가구 임대주택 공급 - 마켓인</b> 연계 스마트 시공·안전관리 및 디지털 청약 플랫폼 활용성 지속 확대"
+        "p": "<span class='px-2 py-0.5 bg-blue-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>매년 분당신도시 하나씩 짓는다…LH, 5년간 182조 규모 공공주택 발주 - 매일경제</b> 관련 정부·지자체 주택공급 정책 기조 및 공공성 강화 요구 반영",
+        "e": "<span class='px-2 py-0.5 bg-emerald-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>LH, 1기 신도시 선도지구 군포 산본 11구역 시공자 선정 착수 - 연합뉴스</b> 등 부동산 PF·금리 여건 변화에 대응한 금융지원 및 사업비 조달 이슈 부각",
+        "s": "<span class='px-2 py-0.5 bg-orange-500 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>LH, 영주귀국 사할린 동포 140세대에 임대주택 지원 - 천지일보</b> 등 입주민·지역사회의 정주여건 개선 및 공공주택 이미지 쇄신 요구 증대",
+        "t": "<span class='px-2 py-0.5 bg-purple-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>지방 미분양 매입도 부진한데…수도권 확대에 실효성 ‘글쎄’ - 이투데이</b> 연계 스마트 시공·안전관리 및 디지털 청약 플랫폼 활용성 지속 확대"
     },
     "swot": {
-        "s": "<span class='text-blue-600 font-bold'>[실시간 강점]</span> <b>LH, 영주귀국 사할린 동포 140세대에 임대주택 공급 - 뉴시스</b> 보도에서 확인되듯 대규모 공공택지·신도시를 주도하는 독점적 사업 실행력",
-        "w": "<span class='text-red-600 font-bold'>[실시간 약점]</span> <b>LH, 규제혁신 대상 중소벤처기업부 장관상 수상 - 매일경제 마켓</b> 관련 대규모 정책사업 추진에 따른 선투자 부채 누적 및 조직 통제 부담",
-        "o": "<span class='text-emerald-600 font-bold'>[실시간 기회]</span> <b>LH, 남양주 왕숙2, 수원 당수 등 올 하반기 공공주택 9000가구 민간참여 공모 - 스마트투데이</b> 등 유관기관(HUG·지자체) 협력을 통한 민간참여 활성화 및 공급 확대 여건 조성",
-        "t": "<span class='text-orange-600 font-bold'>[실시간 위협]</span> <b>임대말소 아파트 퇴로 열리나…LH에 팔면 양도세 최대 2억 감면 추진 - 조세일보</b> 등 지자체별 10여 개 이상의 복합 현안 건의와 보상·인허가 지연 리스크"
+        "s": "<span class='text-blue-600 font-bold'>[실시간 강점]</span> <b>매년 분당신도시 하나씩 짓는다…LH, 5년간 182조 규모 공공주택 발주 - 매일경제</b> 보도에서 확인되듯 대규모 공공택지·신도시를 주도하는 독점적 사업 실행력",
+        "w": "<span class='text-red-600 font-bold'>[실시간 약점]</span> <b>이성훈 LH 사장 \"5년간 수도권 공공주택 49.7만가구 착공\"…역대 최대 규모 - 머니투데이 - 머니투데이</b> 관련 대규모 정책사업 추진에 따른 선투자 부채 누적 및 조직 통제 부담",
+        "o": "<span class='text-emerald-600 font-bold'>[실시간 기회]</span> <b>LH, 1기 신도시 선도지구 군포 산본 11구역 시공자 선정 착수 - 연합뉴스</b> 등 유관기관(HUG·지자체) 협력을 통한 민간참여 활성화 및 공급 확대 여건 조성",
+        "t": "<span class='text-orange-600 font-bold'>[실시간 위협]</span> <b>LH, 영주귀국 사할린 동포 140세대에 임대주택 지원 - 천지일보</b> 등 지자체별 10여 개 이상의 복합 현안 건의와 보상·인허가 지연 리스크"
     },
     "forces": {
-        "rivalry": "<span class='text-blue-700 font-bold'>[금일 동향 반영]</span> <b>LH, 영주귀국 사할린 동포 140세대에 임대주택 공급 - 뉴시스</b> 사례처럼 공공단지 명칭 변경 및 고급화를 통해 민간 브랜드 아파트와의 경쟁력 격차 축소 추진 중.",
-        "entrants": "<span class='text-emerald-700 font-bold'>[금일 동향 반영]</span> <b>임대말소 아파트 퇴로 열리나…LH에 팔면 양도세 최대 2억 감면 추진 - 조세일보</b> 등 대규모 신규 택지개발은 법적 수용권과 막대한 자본이 필수적이어서 민간 신규 진입은 여전히 불가능.",
-        "substitutes": "<span class='text-purple-700 font-bold'>[금일 동향 반영]</span> 민간 정비사업 위축 속에 3기 신도시 및 민간참여 공공주택(<b>LH, 남양주 왕숙2, 수원 당수 등 올 하반기 공공주택 9000가구 민간참여 공모 - 스마트투데이</b>)이 핵심 주거 대안으로 부상.",
-        "buyers": "<span class='text-red-700 font-bold'>[금일 동향 반영]</span> <b>LH, 영주귀국 사할린 동포 140세대에 임대주택 공급 - 뉴시스</b> 등 입주민들의 단지 네이밍·품질 향상 요구가 직접 반영될 만큼 수요자(국민·지자체) 교섭력이 극대화됨.",
-        "suppliers": "<span class='text-orange-700 font-bold'>[금일 동향 반영]</span> <b>LH, 남양주 왕숙2, 수원 당수 등 올 하반기 공공주택 9000가구 민간참여 공모 - 스마트투데이</b> 등 민간 건설사의 자금조달(저리 대출 보증)을 지원하며 시공사 참여를 유도해야 하는 상황."
+        "rivalry": "<span class='text-blue-700 font-bold'>[금일 동향 반영]</span> <b>매년 분당신도시 하나씩 짓는다…LH, 5년간 182조 규모 공공주택 발주 - 매일경제</b> 사례처럼 공공단지 명칭 변경 및 고급화를 통해 민간 브랜드 아파트와의 경쟁력 격차 축소 추진 중.",
+        "entrants": "<span class='text-emerald-700 font-bold'>[금일 동향 반영]</span> <b>LH, 영주귀국 사할린 동포 140세대에 임대주택 지원 - 천지일보</b> 등 대규모 신규 택지개발은 법적 수용권과 막대한 자본이 필수적이어서 민간 신규 진입은 여전히 불가능.",
+        "substitutes": "<span class='text-purple-700 font-bold'>[금일 동향 반영]</span> 민간 정비사업 위축 속에 3기 신도시 및 민간참여 공공주택(<b>LH, 1기 신도시 선도지구 군포 산본 11구역 시공자 선정 착수 - 연합뉴스</b>)이 핵심 주거 대안으로 부상.",
+        "buyers": "<span class='text-red-700 font-bold'>[금일 동향 반영]</span> <b>매년 분당신도시 하나씩 짓는다…LH, 5년간 182조 규모 공공주택 발주 - 매일경제</b> 등 입주민들의 단지 네이밍·품질 향상 요구가 직접 반영될 만큼 수요자(국민·지자체) 교섭력이 극대화됨.",
+        "suppliers": "<span class='text-orange-700 font-bold'>[금일 동향 반영]</span> <b>LH, 1기 신도시 선도지구 군포 산본 11구역 시공자 선정 착수 - 연합뉴스</b> 등 민간 건설사의 자금조달(저리 대출 보증)을 지원하며 시공사 참여를 유도해야 하는 상황."
     },
     "stakeholder": {
-        "gov": "<span class='text-red-700 font-bold'>[금일 뉴스 연동]</span> 국토부·HUG 등 유관기관과의 정책 공조(<b>LH, 남양주 왕숙2, 수원 당수 등 올 하반기 공공주택 9000가구 민간참여 공모 - 스마트투데이</b>) 및 주택공급 목표 달성 독려 지속.",
-        "public": "<span class='text-blue-700 font-bold'>[금일 뉴스 연동]</span> 입주예정자 및 지자체(<b>임대말소 아파트 퇴로 열리나…LH에 팔면 양도세 최대 2억 감면 추진 - 조세일보</b>)의 광역교통·택지개발 현안 건의가 집중되며 밀착 소통 요구 증대.",
-        "media": "<span class='text-gray-800 font-bold'>[금일 뉴스 연동]</span> 오늘 수집된 35건의 보도(<b>LH, 영주귀국 사할린 동포 140세대에 임대주택 공급 - 뉴시스</b> 등)를 통해 사업 추진 속도 및 공공성 이행 여부를 상시 모니터링 중.",
-        "partner": "<span class='text-orange-800 font-bold'>[금일 뉴스 연동]</span> 민간참여 공공주택 금융지원(<b>LH, 남양주 왕숙2, 수원 당수 등 올 하반기 공공주택 9000가구 민간참여 공모 - 스마트투데이</b>)에 따른 중견·대형 건설사의 사업 참여 관심도 제고."
+        "gov": "<span class='text-red-700 font-bold'>[금일 뉴스 연동]</span> 국토부·HUG 등 유관기관과의 정책 공조(<b>LH, 1기 신도시 선도지구 군포 산본 11구역 시공자 선정 착수 - 연합뉴스</b>) 및 주택공급 목표 달성 독려 지속.",
+        "public": "<span class='text-blue-700 font-bold'>[금일 뉴스 연동]</span> 입주예정자 및 지자체(<b>LH, 영주귀국 사할린 동포 140세대에 임대주택 지원 - 천지일보</b>)의 광역교통·택지개발 현안 건의가 집중되며 밀착 소통 요구 증대.",
+        "media": "<span class='text-gray-800 font-bold'>[금일 뉴스 연동]</span> 오늘 수집된 35건의 보도(<b>매년 분당신도시 하나씩 짓는다…LH, 5년간 182조 규모 공공주택 발주 - 매일경제</b> 등)를 통해 사업 추진 속도 및 공공성 이행 여부를 상시 모니터링 중.",
+        "partner": "<span class='text-orange-800 font-bold'>[금일 뉴스 연동]</span> 민간참여 공공주택 금융지원(<b>LH, 1기 신도시 선도지구 군포 산본 11구역 시공자 선정 착수 - 연합뉴스</b>)에 따른 중견·대형 건설사의 사업 참여 관심도 제고."
     },
     "seven_s": {
-        "shared": "<span class='text-yellow-300 font-bold'>[금일 이슈: LH, 영주귀국 사할린 동포 140세대에 임대주택 공급 - 뉴시스]</span> 기존의 획일적 '공공임대' 이미지를 탈피하고 입주민 자부심을 높이는 수요자 중심 주거가치 재정립.",
-        "strategy": "<span class='text-red-600 font-bold'>[금일 전략 동향]</span> <b>LH, 남양주 왕숙2, 수원 당수 등 올 하반기 공공주택 9000가구 민간참여 공모 - 스마트투데이</b> 등 금융·보증 연계를 통한 민간참여 공공주택 공급 가속화 전략 가동.",
-        "structure": "<span class='text-orange-600 font-bold'>[금일 조직 동향]</span> <b>임대말소 아파트 퇴로 열리나…LH에 팔면 양도세 최대 2억 감면 추진 - 조세일보</b> 등 지역별 현안 해결을 위해 지자체-지역본부 간 실무 협의체 및 본부장 책임경영 강화.",
-        "systems": "<span class='text-yellow-600 font-bold'>[금일 시스템 동향]</span> HUG 보증 연계 저리 대출 시스템(<b>LH, 남양주 왕숙2, 수원 당수 등 올 하반기 공공주택 9000가구 민간참여 공모 - 스마트투데이</b>) 및 디지털 기반 사업관리 프로세스 고도화.",
-        "staff": "<span class='text-green-600 font-bold'>[금일 인력 동향]</span> 신도시 입주 지원 및 지자체 복합 현안(<b>LH, 규제혁신 대상 중소벤처기업부 장관상 수상 - 매일경제 마켓</b>) 조율을 위한 현장 전문인력 역량 집중.",
-        "style": "<span class='text-blue-600 font-bold'>[금일 문화 동향]</span> 기관장 및 경영진이 지자체장과 직접 만나 현안을 논의(<b>LH, 규제혁신 대상 중소벤처기업부 장관상 수상 - 매일경제 마켓</b>)하는 현장·소통 중심 리더십 발휘.",
-        "skills": "<span class='text-purple-600 font-bold'>[금일 핵심 역량]</span> 3기 신도시 최초 입주 단지 준공(<b>LH, 영주귀국 사할린 동포 140세대에 임대주택 공급 - 뉴시스</b>) 및 대규모 복합 금융·택지 개발을 완수하는 종합 사업관리 역량."
+        "shared": "<span class='text-yellow-300 font-bold'>[금일 이슈: 매년 분당신도시 하나씩 짓는다…LH, 5년간 182조 규모 공공주택 발주 - 매일경제]</span> 기존의 획일적 '공공임대' 이미지를 탈피하고 입주민 자부심을 높이는 수요자 중심 주거가치 재정립.",
+        "strategy": "<span class='text-red-600 font-bold'>[금일 전략 동향]</span> <b>LH, 1기 신도시 선도지구 군포 산본 11구역 시공자 선정 착수 - 연합뉴스</b> 등 금융·보증 연계를 통한 민간참여 공공주택 공급 가속화 전략 가동.",
+        "structure": "<span class='text-orange-600 font-bold'>[금일 조직 동향]</span> <b>LH, 영주귀국 사할린 동포 140세대에 임대주택 지원 - 천지일보</b> 등 지역별 현안 해결을 위해 지자체-지역본부 간 실무 협의체 및 본부장 책임경영 강화.",
+        "systems": "<span class='text-yellow-600 font-bold'>[금일 시스템 동향]</span> HUG 보증 연계 저리 대출 시스템(<b>LH, 1기 신도시 선도지구 군포 산본 11구역 시공자 선정 착수 - 연합뉴스</b>) 및 디지털 기반 사업관리 프로세스 고도화.",
+        "staff": "<span class='text-green-600 font-bold'>[금일 인력 동향]</span> 신도시 입주 지원 및 지자체 복합 현안(<b>이성훈 LH 사장 \"5년간 수도권 공공주택 49.7만가구 착공\"…역대 최대 규모 - 머니투데이 - 머니투데이</b>) 조율을 위한 현장 전문인력 역량 집중.",
+        "style": "<span class='text-blue-600 font-bold'>[금일 문화 동향]</span> 기관장 및 경영진이 지자체장과 직접 만나 현안을 논의(<b>이성훈 LH 사장 \"5년간 수도권 공공주택 49.7만가구 착공\"…역대 최대 규모 - 머니투데이 - 머니투데이</b>)하는 현장·소통 중심 리더십 발휘.",
+        "skills": "<span class='text-purple-600 font-bold'>[금일 핵심 역량]</span> 3기 신도시 최초 입주 단지 준공(<b>매년 분당신도시 하나씩 짓는다…LH, 5년간 182조 규모 공공주택 발주 - 매일경제</b>) 및 대규모 복합 금융·택지 개발을 완수하는 종합 사업관리 역량."
     },
     "vrio": {
-        "asis": "<b>[금일 포착된 현안]</b> 임대말소 아파트 퇴로 열리나…LH에 팔면 양도세 최대 2억 감면 추진 - 조세일보 등 지자체별 산적한 현안 요구 및 민간 건설사 자금난에 따른 공급 지연 우려",
-        "tobe": "<b>[금일 도출된 해법]</b> LH, 남양주 왕숙2, 수원 당수 등 올 하반기 공공주택 9000가구 민간참여 공모 - 스마트투데이 등 정책금융 연계 지원 및 지자체장 직접 협의를 통한 사업 속도전 전개",
-        "comment": "오늘 보도된 <b>'LH, 영주귀국 사할린 동포 140세대에 임대주택 공급 - 뉴시스'</b> 및 <b>'LH, 남양주 왕숙2, 수원 당수 등 올 하반기 공공주택 9000가구 민간참여 공모 - 스마트투데이'</b> 이슈를 VRIO 관점에서 진단한 결과, LH의 <b>'정책금융 연계력'</b>과 <b>'3기 신도시 택지개발 실행력'</b>은 민간이 모방할 수 없는 <b>지속적 경쟁우위(O·O·O·O)</b> 자원임이 재확인되었습니다."
+        "asis": "<b>[금일 포착된 현안]</b> LH, 영주귀국 사할린 동포 140세대에 임대주택 지원 - 천지일보 등 지자체별 산적한 현안 요구 및 민간 건설사 자금난에 따른 공급 지연 우려",
+        "tobe": "<b>[금일 도출된 해법]</b> LH, 1기 신도시 선도지구 군포 산본 11구역 시공자 선정 착수 - 연합뉴스 등 정책금융 연계 지원 및 지자체장 직접 협의를 통한 사업 속도전 전개",
+        "comment": "오늘 보도된 <b>'매년 분당신도시 하나씩 짓는다…LH, 5년간 182조 규모 공공주택 발주 - 매일경제'</b> 및 <b>'LH, 1기 신도시 선도지구 군포 산본 11구역 시공자 선정 착수 - 연합뉴스'</b> 이슈를 VRIO 관점에서 진단한 결과, LH의 <b>'정책금융 연계력'</b>과 <b>'3기 신도시 택지개발 실행력'</b>은 민간이 모방할 수 없는 <b>지속적 경쟁우위(O·O·O·O)</b> 자원임이 재확인되었습니다."
     },
     "keywords": [
         "#한국토지주택공사",
         "#3기신도시",
         "#공공주택_공급",
-        "#임대주택",
+        "#공공주택",
+        "#5년간",
+        "#수도권",
+        "#발주",
         "#공급",
-        "#사할린",
-        "#동포",
-        "#영주귀국",
-        "#140세대에",
-        "#223명에"
+        "#임대주택",
+        "#착공"
     ],
     "news_items": [
+        {
+            "title": "매년 분당신도시 하나씩 짓는다…LH, 5년간 182조 규모 공공주택 발주 - 매일경제",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkeE9OU1NxN09KaklRbFotbDBWaG1OS1l3UXpzRkFva3ZadXFDUzFpZXhYTGlpc29sbFkxMFM4clM1dXVCMVFXTS1samlYbmh2WWhkQTREZWZZNllLU1RiQU5n?oc=5",
+            "snippet": "발행일시: Mon, 30 Nov 2026 01:30:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+        },
+        {
+            "title": "LH, 1기 신도시 선도지구 군포 산본 11구역 시공자 선정 착수 - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54QThucG9KZ0NURFRpekxURkhqX2hkcWo2b2RuM0p3bTdvZFhFZXJfeDFrMXhFT1J3U01mMmRwcW5KcUJVbTdYU2ZSSktwblg0N191bXpUampGTEXSAWBBVV95cUxNWnozUnUxWE1zOGtySEJDOGtTbk1MT0E5X3pQR2dqRm11TU5UR0NDX0wySXhPWFJYWl9ESGRBcEhLajNCSG53ZW1faHhCc1VuZVAyMlBxMDl3MHVza2ExREI?oc=5",
+            "snippet": "발행일시: Mon, 30 Nov 2026 01:26:43 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+        },
+        {
+            "title": "이성훈 LH 사장 \"5년간 수도권 공공주택 49.7만가구 착공\"…역대 최대 규모 - 머니투데이 - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5paUp5VkhZTTEzYUV5NHkySl9OQ3U4dzhTN21RWXB2SXkzUGdibFFrZkh2TFJNOWliS3lON0JKQXRvUHBzeV9iMFdVRHF4djc5cXBoV2lHYkhzOVF1akQ0NGdTY0lTR0VnY2fSAW9BVV95cUxPclBxSXN3UkhCSXdKSVJoX0xKTEN1QzJ0SzRNN25VZFA3dHJRWWxfakNTN3NZV1ZqZk5QTjBaRlV4WXQwNXJJaGRMdmI4SVpva3RHTUdmS25hLU9DOFZ0ZHlfQ2FwcGpudDQ5RUp3NnM?oc=5",
+            "snippet": "발행일시: Mon, 30 Nov 2026 01:19:38 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+        },
+        {
+            "title": "LH, 영주귀국 사할린 동포 140세대에 임대주택 지원 - 천지일보",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SLTNyeDRBNENoRjhETjJoNjBOVDhIMDRNNVllN3BxZkQtYWVhU2lQckNtdXkyd0RDVGFpN1BJc3hpZjl1SmJvZjdsbXdFanZGNWVBejJmSS1WNW4xakpNTTN6VjUtRnc3bkE?oc=5",
+            "snippet": "발행일시: Sun, 29 Nov 2026 10:06:21 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+        },
+        {
+            "title": "지방 미분양 매입도 부진한데…수도권 확대에 실효성 ‘글쎄’ - 이투데이",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IZEIwOVpUVGd4aFB0NlEwZDZ1UFNyODFGVm43bFhaV19iOEwxLXBaSThyd05PYXFaRnlPTDlNX0hBcGVZazJJX3psc0I0cnNmZlBrQQ?oc=5",
+            "snippet": "발행일시: Sun, 29 Nov 2026 08:00:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+        },
         {
             "title": "임대말소 아파트 퇴로 열리나…LH에 팔면 양도세 최대 2억 감면 추진 - 조세일보",
             "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hQ0JzYXpHWDh3TTBZSlhtZ2s2MGZuN0ZJOUVtdmhKelpUeHVkT1VDdllNSnhyS0FSSHVPaXpzeUV0ejd2c2V2VXNEMVBzSTkwLTlySm54WXFyV25BblFj?oc=5",
             "snippet": "발행일시: Fri, 27 Nov 2026 09:05:41 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH, 영주귀국 사할린 동포 140세대에 임대주택 공급 - 뉴시스",
-            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oNEVXeTI5QjZVcXpmVUp4akMyaGlwM3poR2NnNmVBVEZkRURpTnliZEYxZ3M3X0RwNmFHYlJHVTNmMlgxd3ZYRERQaXhwbjZMbEJhUzhkWDk5YlFXM2tHRDRR?oc=5",
-            "snippet": "발행일시: Fri, 27 Nov 2026 01:26:42 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "국토부 이어 LH 인증감리제…‘옥상옥’ 우려 - 대한경제",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yNUZkejdrNVlCZnpRZ3pBclN4eTJmU1VsYXlGNlA4bEgtR1dDT25aaS1yOG0tYS1LMlhaTXFQY0x6bDBhYnJhdFd2UmRYanNCT0NXSC1ucU9OOFZNRlhXUFo0ZFBmcFlUSlBxY2lBSlkyOVFK?oc=5",
+            "snippet": "발행일시: Sun, 29 Nov 2026 21:00:52 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH, 고국 돌아온 사할린 동포 140가구 임대주택 공급 - 마켓인",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZaG5kRE93czFZV1BqRkJ1TEI0dzdLbXlfRnpVbU9hbE1kM1VPUDA2Z3JpdTFPWUVMbGszdUJqNFBrVHp4YXlWUDROVkVRX1UzelEwWEo3SFRYTnEtc2o1VFlEbi1Hblk2WWo2SmtzS3ZYTXM?oc=5",
-            "snippet": "발행일시: Fri, 27 Nov 2026 00:45:47 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "한국토지주택공사(LH), 수도권 공공주택 50만호 착공 - 국토일보",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nenJCUXktOE9qQjNnYkhNS3liNjJBT0pldFBWMVZib1hOSlRRV0lienZRWlBwNFllZTdBSEw3aWd3QjNuaE5IVGFPVEpCdUtEWldDeEZJeGswbkZobERMUFJtUng?oc=5",
+            "snippet": "발행일시: Mon, 30 Nov 2026 00:44:21 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH, 영주귀국 사할린 동포 223명에 임대주택 지원 - 매일경제 마켓",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kb1doaVZVVlhFbzYyRWdLUU9ud245eXMzZHFqUmxQQ1psWEdWbF9JeVNYUTNTNTdsT2lsbGxqcjBDZ3JlQVFVd081ZkwzRU1hZkE?oc=5",
-            "snippet": "발행일시: Fri, 27 Nov 2026 01:24:56 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "건설업계에 '단비'…LH, 2030년까지 182조원 규모 공공주택 발주 - 신아일보",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDSkpzNEl0dUJUd3BDakdMM2trcEJpc2lkT3hYT1I1enlkS1pmaFJsc2FBWnFna3dCSWM2bWJUNWhCcU1jeGRVdDYzZ1VsdmpUOThEcDB4Sk53WkdfSmprYTl0UHpmVzRVeGxpdERIWms?oc=5",
+            "snippet": "발행일시: Mon, 30 Nov 2026 01:53:36 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "[공급의 빈틈] ㊥ 승인받고도 첫 삽 못 뜬 LH 주택 20만가구…토지 확보 '발목' - 아시아타임즈",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YajY4NmNQcXhILXBUeC1LR0trdFpDSDkwcWhwclE0cXQ4bmJjUmFJV0pzTnZSTDlXT0ZnN2hCNktHWjJLNHBJVUNLd2E0bzBDeTdWTkl2TC03ZHpBbWc?oc=5",
-            "snippet": "발행일시: Sat, 28 Nov 2026 02:01:03 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH 5년간 수도권 공공주택 49.7만 호 착공 - 뉴스클레임",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxRkRhTUlnXzBhRXFEaXQ3ajBSdFdLa0M4TjZuREljcnUyYS1PaXpXc0dkRlprYkRBMzNQMFJJZnQ3YW1IVldzQTB2SmtkZy1UbjVNcVp5YWNFQ3JTUnFTcm9FUW8waHc0eWRLRUdwb0TSAXRBVV95cUxNcHNkR1doMnhscG1LX2FndzhSbVVOVjVHNm4wRW9jY3huSzdCdjM2NGhDVWhZZWgwU0xKZlB3eE1rckFyd2tNYXZjeUdmbUFVWFpsaWdja011ZGltWk15djFkRUs0NWdlUms3OTBLX0pnNkpVRQ?oc=5",
+            "snippet": "발행일시: Mon, 30 Nov 2026 01:17:25 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "건설협회, 170兆 LH 공공주택 발주계획에 \"건설경기 회복 기대\" - 이데일리TV",
-            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZeDhUbXRKcFQ4YXExMDlmYWpnYjlzd2xyYXYxN3hNb3dDMDVkbHRYcjFoZDJjSk80ZGxnTHE4eGFKOGhoYkQxNDJLWXZmZXF4ZUZicjJoWVU4b0FNSGhROE9aMWFmbVV0VXNKTEpxWlgwV0ZFaWJfYTBjVQ?oc=5",
-            "snippet": "발행일시: Thu, 26 Nov 2026 23:40:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 5년간 수도권 공공주택 49.7만호 착공…182조 발주 - 전기신문",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aMnhYalJZVGdXOVpmTHdpLXNiMTRFOF8tUV81RUdtdFpmdU5HVE5qLWVNUkl0X3lOdXFPbHJpU01MNGI4RThyRGtPS2lHdm9YWEMwaVQ3V0J0UkZvMkVLd2dWaEpxVk5xbjM3N2R2OGLSAXBBVV95cUxOWjJ4WGpSWVRnVzlaZkx3aS1zYjE0RThfLVFfNUVHbXRaZnVOR1ROai1lTVJJdF95TnVxT2xyaVNNTDRiOEU4ckRrT0tpR3ZvWFhDMGlUN1dCdFJGbzJFS3dnVmhKcVZOcW4zNzdkdjhi?oc=5",
+            "snippet": "발행일시: Mon, 30 Nov 2026 01:10:34 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "공공임대 공동시설이 과학배움터로… LH, ‘우리동네 과학방’ 운영 - Chosunbiz",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVGg1ZjJxMS1rNkZFODItRGRoVlBCQkdiYWI2VWZUX29jMk54a3NKd1FUMktYaWxuaGtabmtaQXVaQ19Ob0d2UEJIRGwyMVNaczZkdFRjcWV4N2RvTjVMQkRWTjh1emJMQjhWOWtfYkx2QXBGY0VvWHZGWGhCdFZRa1kwdFpiSl9URmNNQWJ5djQtLWE2TlVGRtIBrAFBVV95cUxOcUlFdWJGcE5jNGhLc1lyOVhqbUVGSmFQNkUzWDktT2tnakxpblhUNkhPeWd0aFVISGU3Yy0zcTJ1UTd6bjh1aDNFZVlyUUZfZlNvMEFoaEkzd0VQRm1xU01OMjFYdFl0YW03cFhvRFpDQmxsSWxLTURacHZBenJjQkl6cDhtdmxFRUt4WUh6QXdreHJFbS1JOHVWa3BJQnA1akhiMk5wX1Rscnd4?oc=5",
-            "snippet": "발행일시: Thu, 26 Nov 2026 07:47:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 5년간 수도권 공공주택 50만가구 착공…182조 발주 - 파이낸셜뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PTjFITUxRcWkxYTlIbUdIWFRIZmQzelVJcGFYeXE4MnhzQXpJS2g2MDNhd0Rtemk5WEt0c29GS2FtalM2T1ZWNEpLZE1KQ0pIMXdZNUMxRXk4dw?oc=5",
+            "snippet": "발행일시: Mon, 30 Nov 2026 00:40:16 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "[LH 아파트 입찰] 최대어 낚은 이수건설 선두…대방ㆍ서한ㆍ금강ㆍ동부 2건씩 수확 - 대한경제",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GLVlzNkpuS0k5X1FPYVVOQzVudmk2Ml9VN09uLWE1bUpxNzVhQ1hLaFozZU5VaVo0VjF5T2VKakdQTXktUzBVZlFpTG9GOFU1RDBEQ1hPbmRBSUNyMHB4cmlPdnZud2hHZ3hiVTBidXVmWG8?oc=5",
-            "snippet": "발행일시: Wed, 25 Nov 2026 21:00:55 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 향후 5년간 수도권 공공주택 등 50만 호 착공…182조원 발주 - 매일일보",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QSGZ5eEV2QllmeXEtckhicnZtVERCR3c2eVFzMUFpWUljX0gxemFITGJXNlJZTVdWRllJRzNCVk9Cc3haM3RsMm01SWxmOFVELVVDLVlCeF9YQXhjeXRQbFhaT20?oc=5",
+            "snippet": "발행일시: Mon, 30 Nov 2026 04:12:21 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH, 규제혁신 대상 중소벤처기업부 장관상 수상 - 매일경제 마켓",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KMUVHMXZKNGU4eWR6Z3ZIVXFMQ0VSQXBiY1Ytbk5OWVNQLXhCSkt4akRIWi1DZ25LWEJvNEUwTFJmZFRKOG02WEZUcFRQWmpUaWc?oc=5",
-            "snippet": "발행일시: Thu, 26 Nov 2026 04:51:09 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "李정부 주택 공급 속도전…LH, 역대 최대 182조원 발주 - 더팩트",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sM19fOEJ3RDhIQmJpUk1vUnExbGZLaDczVHUzc1FpOEdlNFl0ZUphVHRxN01KckR5YnQ3SV94cDBlSU9TWW14YVZGLWFFeV9XNkxLNjM4VFoxQdIBVEFVX3lxTE9zNjJFSTItMlJ0dTFUQXM4RHRQal9kVzRzUDBmQjRqZ1F5eXBvNjBpZVNHMmJQd0N0WmV6Y3kyRU50SUxrMF9FVHR6bXE5bE1Vc05YUw?oc=5",
+            "snippet": "발행일시: Mon, 30 Nov 2026 01:19:16 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "'LH 50만호 착공'에 주택업계 환영…“수도권 공급 기반 강화” - 마켓인",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94cW5kbEluMHJIajZKV05jUFlzQTFtQzhvZVpjU3JPVGNmdXFBcEx1djhBaGQ4c0ZOVmI3NGVmUG1pTmUybG1ELURXUlU2VzY0SDJhaTNMaGRzMVNhOXkzb05LcXRGQWhUZWJXSWxFSHpiMkE?oc=5",
-            "snippet": "발행일시: Thu, 26 Nov 2026 06:35:05 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
-        },
-        {
-            "title": "수도권 공공 주택 내년 5.6만 가구 모집… 민간 미분양도 LH가 산다 - 조선일보",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONzYzb3d5UzRWLU1KZlYtZmRzdWl5RUFrdjlkcVFUdmFFd1dSdmRqcFNYZTJXc01pVFJHQU9PVWU0bXNzSVVJcUdZV3AwckV1cE44N3JkWXJ3bS1DYVFCYjdvd1JBRmhSbEtNOVJTVnNCSVlIRG5Mdnl0S0xya3phRm5ZLWNUbnhm?oc=5",
-            "snippet": "발행일시: Thu, 26 Nov 2026 06:25:45 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
-        },
-        {
-            "title": "LH, 영주귀국 사할린 동포 140세대 223명에 임대주택 공급 - 주간한국",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GMFE2dzRVSm1iVTBQb2thRXp1TUtXRHZiQlV5UkgwOV9jLVhubmlSTEVTX1duemFnQkc5WDVDSTFkanhiQWZLWXlUcjlmQXhzSU1lblplc3dKaXhpWGprbU12REV6ZHZPenpyZlF2MnDSAXRBVV95cUxOeG5rT3c3N001YmNQeWdZemlUY0x4aXF1aldmeVlvZEFWSGJuektuNFhfVm1FeXUtQldlb3A4U3RXUzM5SFRBZUVwUnZhWFZxcHp3OGFVNEhMbFZPVVdNc2V4MHZxT3N5TVI2SkRneDNqVF93ag?oc=5",
-            "snippet": "발행일시: Fri, 27 Nov 2026 05:38:45 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
-        },
-        {
-            "title": "구리토평2지구, 토지 소유자·주민 경남 진주 LH 앞에서 대규모 집회 - 기호일보",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96MG5JWUgxb2kzUFc4V0gxc1RNeFdUQmF2NGRQZUdEa25WQ2ptcmViYmlmZmk2OE5WUGIxWGttaE03VXVZQ3J1QjFxUFZzcjA0WHJtLXdoeU9PRFhBVmVMVzNnQjZMWFc5OXhucUNEVQ?oc=5",
-            "snippet": "발행일시: Wed, 18 Nov 2026 08:00:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
-        },
-        {
-            "title": "LH, 남양주 왕숙2, 수원 당수 등 올 하반기 공공주택 9000가구 민간참여 공모 - 스마트투데이",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FTjRuSWwyaklkWXhwdkwxSmtxZDl5RHB0aUV3bWRleWN3UkdJS3NaVmRrLWRsTkFQRXNLMVdpQmdmN3g3S2VnWk5yQ0hteGF6a08zaE5EM1o4NlVaZnIw?oc=5",
-            "snippet": "발행일시: Mon, 16 Nov 2026 08:00:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
-        },
-        {
-            "title": "한국토지주택공사(LH), 단지 내 커뮤니티 공간에 '우리동네 과학방' 조성 - 국토일보",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WLTcyampMeVloTEJ3YWlDSDQteGRncGl1X182aU9fYXMyMmoyeUJ4dkJrQ1d1V3JDUUk4ZVloWWpaR2d0cEQwa0pybEJneE93ZmpqQi16WEJGNzg3cmFhTUxiTVI?oc=5",
-            "snippet": "발행일시: Thu, 26 Nov 2026 07:40:26 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 군포산본 11구역 시공사 선정 절차 착수 - 연합인포맥스",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2UlRtcXh0bDhLTE51RVpMT0E1UTEzeHRUWVd5amZhRkRGQ0xkWTBHR0EycjRfRlU4T1gzUDBDaFI2LXJlMWZvWEYtbGt2ZGwyejl0eHhHVmUwNFNlVXRRQWNZWDVMa0RLb2E2cTRGNDg?oc=5",
+            "snippet": "발행일시: Mon, 30 Nov 2026 00:58:34 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         }
     ],
     "raw_news_count": 35
