@@ -1,142 +1,142 @@
 {
-    "update_time": "2026-12-07 09:00",
+    "update_time": "2026-12-08 09:00",
     "summary": "오늘 오전 09:00 기준 총 35건의 방대한 LH 관련 최신 언론 보도를 심층 마이닝하여 8대 전략 분석 프레임워크 전체에 자동 반영했습니다.",
     "opportunities": [
-        "<b>[금일 보도 기회]</b> LH, 자립준비청년·가정 밖 청소년 입주지원금 확대 - BBS 불교방송 등 핵심 주택공급 및 브랜드 고급화 정책 가시화",
-        "<b>[금융·사업 기회]</b> “65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스 통한 민간 건설사 참여 유인 및 공급 속도 제고",
+        "<b>[금일 보도 기회]</b> LH, 수도권 22곳 공공재개발⋯ “주택 공급 속도 높인다” - 국민일보 등 핵심 주택공급 및 브랜드 고급화 정책 가시화",
+        "<b>[금융·사업 기회]</b> LH·금융기관, 생계위기 임차인 위해 4억5000만원 기탁 - 뉴시스 통한 민간 건설사 참여 유인 및 공급 속도 제고",
         "<b>[기존 핵심 기회]</b> '9·7 주택공급 확대방안' 직접시행 전환 및 베트남 스마트시티 수출 본격화"
     ],
     "threats": [
-        "<b>[현안·갈등 요인]</b> 하남시-LH, 감일지구 주민 편의시설 확충 맞손 - 인천일보 등 지자체·지역주민 요구사항 급증에 따른 사업 조율 부담",
+        "<b>[현안·갈등 요인]</b> LH·은행 3곳, 임대료 못 낸 위기가구에 4억5000만원 - 파이낸셜뉴스 등 지자체·지역주민 요구사항 급증에 따른 사업 조율 부담",
         "<b>[재무 건전성 압박]</b> 부채 173.7조 원(230.8%) 돌파 및 2030년 372.8조 원 전망에 따른 재정 부담",
         "<b>[조직·원가 리스크]</b> '9·3 기능개혁안' 노사 갈등 및 원자재가 상승에 따른 공사비 증액 압박"
     ],
     "pest": {
-        "p": "<span class='px-2 py-0.5 bg-blue-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>LH, 자립준비청년·가정 밖 청소년 입주지원금 확대 - BBS 불교방송</b> 관련 정부·지자체 주택공급 정책 기조 및 공공성 강화 요구 반영",
-        "e": "<span class='px-2 py-0.5 bg-emerald-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스</b> 등 부동산 PF·금리 여건 변화에 대응한 금융지원 및 사업비 조달 이슈 부각",
-        "s": "<span class='px-2 py-0.5 bg-orange-500 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>하남시-LH, 감일지구 주민 편의시설 확충 맞손 - 인천일보</b> 등 입주민·지역사회의 정주여건 개선 및 공공주택 이미지 쇄신 요구 증대",
-        "t": "<span class='px-2 py-0.5 bg-purple-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>LH, 도로공사 데이터안심구역서 미개방 데이터 제공 - 전기신문</b> 연계 스마트 시공·안전관리 및 디지털 청약 플랫폼 활용성 지속 확대"
+        "p": "<span class='px-2 py-0.5 bg-blue-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>LH, 수도권 22곳 공공재개발⋯ “주택 공급 속도 높인다” - 국민일보</b> 관련 정부·지자체 주택공급 정책 기조 및 공공성 강화 요구 반영",
+        "e": "<span class='px-2 py-0.5 bg-emerald-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>LH·금융기관, 생계위기 임차인 위해 4억5000만원 기탁 - 뉴시스</b> 등 부동산 PF·금리 여건 변화에 대응한 금융지원 및 사업비 조달 이슈 부각",
+        "s": "<span class='px-2 py-0.5 bg-orange-500 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>LH·은행 3곳, 임대료 못 낸 위기가구에 4억5000만원 - 파이낸셜뉴스</b> 등 입주민·지역사회의 정주여건 개선 및 공공주택 이미지 쇄신 요구 증대",
+        "t": "<span class='px-2 py-0.5 bg-purple-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>한국토지주택공사, 첫 공공AI진단 ‘거버넌스대상’ 영예 - 뉴스타운</b> 연계 스마트 시공·안전관리 및 디지털 청약 플랫폼 활용성 지속 확대"
     },
     "swot": {
-        "s": "<span class='text-blue-600 font-bold'>[실시간 강점]</span> <b>LH, 자립준비청년·가정 밖 청소년 입주지원금 확대 - BBS 불교방송</b> 보도에서 확인되듯 대규모 공공택지·신도시를 주도하는 독점적 사업 실행력",
-        "w": "<span class='text-red-600 font-bold'>[실시간 약점]</span> <b>LH, 도로공사와 데이터 개방 협약…임대주택 계약자료 등 제공 - 연합뉴스</b> 관련 대규모 정책사업 추진에 따른 선투자 부채 누적 및 조직 통제 부담",
-        "o": "<span class='text-emerald-600 font-bold'>[실시간 기회]</span> <b>“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스</b> 등 유관기관(HUG·지자체) 협력을 통한 민간참여 활성화 및 공급 확대 여건 조성",
-        "t": "<span class='text-orange-600 font-bold'>[실시간 위협]</span> <b>하남시-LH, 감일지구 주민 편의시설 확충 맞손 - 인천일보</b> 등 지자체별 10여 개 이상의 복합 현안 건의와 보상·인허가 지연 리스크"
+        "s": "<span class='text-blue-600 font-bold'>[실시간 강점]</span> <b>LH, 수도권 22곳 공공재개발⋯ “주택 공급 속도 높인다” - 국민일보</b> 보도에서 확인되듯 대규모 공공택지·신도시를 주도하는 독점적 사업 실행력",
+        "w": "<span class='text-red-600 font-bold'>[실시간 약점]</span> <b>LH, 퇴거 위기 몰린 임차인 돕는다… .금융기관과 4억5000만원 기부 - Chosunbiz</b> 관련 대규모 정책사업 추진에 따른 선투자 부채 누적 및 조직 통제 부담",
+        "o": "<span class='text-emerald-600 font-bold'>[실시간 기회]</span> <b>LH·금융기관, 생계위기 임차인 위해 4억5000만원 기탁 - 뉴시스</b> 등 유관기관(HUG·지자체) 협력을 통한 민간참여 활성화 및 공급 확대 여건 조성",
+        "t": "<span class='text-orange-600 font-bold'>[실시간 위협]</span> <b>LH·은행 3곳, 임대료 못 낸 위기가구에 4억5000만원 - 파이낸셜뉴스</b> 등 지자체별 10여 개 이상의 복합 현안 건의와 보상·인허가 지연 리스크"
     },
     "forces": {
-        "rivalry": "<span class='text-blue-700 font-bold'>[금일 동향 반영]</span> <b>LH, 자립준비청년·가정 밖 청소년 입주지원금 확대 - BBS 불교방송</b> 사례처럼 공공단지 명칭 변경 및 고급화를 통해 민간 브랜드 아파트와의 경쟁력 격차 축소 추진 중.",
-        "entrants": "<span class='text-emerald-700 font-bold'>[금일 동향 반영]</span> <b>하남시-LH, 감일지구 주민 편의시설 확충 맞손 - 인천일보</b> 등 대규모 신규 택지개발은 법적 수용권과 막대한 자본이 필수적이어서 민간 신규 진입은 여전히 불가능.",
-        "substitutes": "<span class='text-purple-700 font-bold'>[금일 동향 반영]</span> 민간 정비사업 위축 속에 3기 신도시 및 민간참여 공공주택(<b>“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스</b>)이 핵심 주거 대안으로 부상.",
-        "buyers": "<span class='text-red-700 font-bold'>[금일 동향 반영]</span> <b>LH, 자립준비청년·가정 밖 청소년 입주지원금 확대 - BBS 불교방송</b> 등 입주민들의 단지 네이밍·품질 향상 요구가 직접 반영될 만큼 수요자(국민·지자체) 교섭력이 극대화됨.",
-        "suppliers": "<span class='text-orange-700 font-bold'>[금일 동향 반영]</span> <b>“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스</b> 등 민간 건설사의 자금조달(저리 대출 보증)을 지원하며 시공사 참여를 유도해야 하는 상황."
+        "rivalry": "<span class='text-blue-700 font-bold'>[금일 동향 반영]</span> <b>LH, 수도권 22곳 공공재개발⋯ “주택 공급 속도 높인다” - 국민일보</b> 사례처럼 공공단지 명칭 변경 및 고급화를 통해 민간 브랜드 아파트와의 경쟁력 격차 축소 추진 중.",
+        "entrants": "<span class='text-emerald-700 font-bold'>[금일 동향 반영]</span> <b>LH·은행 3곳, 임대료 못 낸 위기가구에 4억5000만원 - 파이낸셜뉴스</b> 등 대규모 신규 택지개발은 법적 수용권과 막대한 자본이 필수적이어서 민간 신규 진입은 여전히 불가능.",
+        "substitutes": "<span class='text-purple-700 font-bold'>[금일 동향 반영]</span> 민간 정비사업 위축 속에 3기 신도시 및 민간참여 공공주택(<b>LH·금융기관, 생계위기 임차인 위해 4억5000만원 기탁 - 뉴시스</b>)이 핵심 주거 대안으로 부상.",
+        "buyers": "<span class='text-red-700 font-bold'>[금일 동향 반영]</span> <b>LH, 수도권 22곳 공공재개발⋯ “주택 공급 속도 높인다” - 국민일보</b> 등 입주민들의 단지 네이밍·품질 향상 요구가 직접 반영될 만큼 수요자(국민·지자체) 교섭력이 극대화됨.",
+        "suppliers": "<span class='text-orange-700 font-bold'>[금일 동향 반영]</span> <b>LH·금융기관, 생계위기 임차인 위해 4억5000만원 기탁 - 뉴시스</b> 등 민간 건설사의 자금조달(저리 대출 보증)을 지원하며 시공사 참여를 유도해야 하는 상황."
     },
     "stakeholder": {
-        "gov": "<span class='text-red-700 font-bold'>[금일 뉴스 연동]</span> 국토부·HUG 등 유관기관과의 정책 공조(<b>“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스</b>) 및 주택공급 목표 달성 독려 지속.",
-        "public": "<span class='text-blue-700 font-bold'>[금일 뉴스 연동]</span> 입주예정자 및 지자체(<b>하남시-LH, 감일지구 주민 편의시설 확충 맞손 - 인천일보</b>)의 광역교통·택지개발 현안 건의가 집중되며 밀착 소통 요구 증대.",
-        "media": "<span class='text-gray-800 font-bold'>[금일 뉴스 연동]</span> 오늘 수집된 35건의 보도(<b>LH, 자립준비청년·가정 밖 청소년 입주지원금 확대 - BBS 불교방송</b> 등)를 통해 사업 추진 속도 및 공공성 이행 여부를 상시 모니터링 중.",
-        "partner": "<span class='text-orange-800 font-bold'>[금일 뉴스 연동]</span> 민간참여 공공주택 금융지원(<b>“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스</b>)에 따른 중견·대형 건설사의 사업 참여 관심도 제고."
+        "gov": "<span class='text-red-700 font-bold'>[금일 뉴스 연동]</span> 국토부·HUG 등 유관기관과의 정책 공조(<b>LH·금융기관, 생계위기 임차인 위해 4억5000만원 기탁 - 뉴시스</b>) 및 주택공급 목표 달성 독려 지속.",
+        "public": "<span class='text-blue-700 font-bold'>[금일 뉴스 연동]</span> 입주예정자 및 지자체(<b>LH·은행 3곳, 임대료 못 낸 위기가구에 4억5000만원 - 파이낸셜뉴스</b>)의 광역교통·택지개발 현안 건의가 집중되며 밀착 소통 요구 증대.",
+        "media": "<span class='text-gray-800 font-bold'>[금일 뉴스 연동]</span> 오늘 수집된 35건의 보도(<b>LH, 수도권 22곳 공공재개발⋯ “주택 공급 속도 높인다” - 국민일보</b> 등)를 통해 사업 추진 속도 및 공공성 이행 여부를 상시 모니터링 중.",
+        "partner": "<span class='text-orange-800 font-bold'>[금일 뉴스 연동]</span> 민간참여 공공주택 금융지원(<b>LH·금융기관, 생계위기 임차인 위해 4억5000만원 기탁 - 뉴시스</b>)에 따른 중견·대형 건설사의 사업 참여 관심도 제고."
     },
     "seven_s": {
-        "shared": "<span class='text-yellow-300 font-bold'>[금일 이슈: LH, 자립준비청년·가정 밖 청소년 입주지원금 확대 - BBS 불교방송]</span> 기존의 획일적 '공공임대' 이미지를 탈피하고 입주민 자부심을 높이는 수요자 중심 주거가치 재정립.",
-        "strategy": "<span class='text-red-600 font-bold'>[금일 전략 동향]</span> <b>“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스</b> 등 금융·보증 연계를 통한 민간참여 공공주택 공급 가속화 전략 가동.",
-        "structure": "<span class='text-orange-600 font-bold'>[금일 조직 동향]</span> <b>하남시-LH, 감일지구 주민 편의시설 확충 맞손 - 인천일보</b> 등 지역별 현안 해결을 위해 지자체-지역본부 간 실무 협의체 및 본부장 책임경영 강화.",
-        "systems": "<span class='text-yellow-600 font-bold'>[금일 시스템 동향]</span> HUG 보증 연계 저리 대출 시스템(<b>“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스</b>) 및 디지털 기반 사업관리 프로세스 고도화.",
-        "staff": "<span class='text-green-600 font-bold'>[금일 인력 동향]</span> 신도시 입주 지원 및 지자체 복합 현안(<b>LH, 도로공사와 데이터 개방 협약…임대주택 계약자료 등 제공 - 연합뉴스</b>) 조율을 위한 현장 전문인력 역량 집중.",
-        "style": "<span class='text-blue-600 font-bold'>[금일 문화 동향]</span> 기관장 및 경영진이 지자체장과 직접 만나 현안을 논의(<b>LH, 도로공사와 데이터 개방 협약…임대주택 계약자료 등 제공 - 연합뉴스</b>)하는 현장·소통 중심 리더십 발휘.",
-        "skills": "<span class='text-purple-600 font-bold'>[금일 핵심 역량]</span> 3기 신도시 최초 입주 단지 준공(<b>LH, 자립준비청년·가정 밖 청소년 입주지원금 확대 - BBS 불교방송</b>) 및 대규모 복합 금융·택지 개발을 완수하는 종합 사업관리 역량."
+        "shared": "<span class='text-yellow-300 font-bold'>[금일 이슈: LH, 수도권 22곳 공공재개발⋯ “주택 공급 속도 높인다” - 국민일보]</span> 기존의 획일적 '공공임대' 이미지를 탈피하고 입주민 자부심을 높이는 수요자 중심 주거가치 재정립.",
+        "strategy": "<span class='text-red-600 font-bold'>[금일 전략 동향]</span> <b>LH·금융기관, 생계위기 임차인 위해 4억5000만원 기탁 - 뉴시스</b> 등 금융·보증 연계를 통한 민간참여 공공주택 공급 가속화 전략 가동.",
+        "structure": "<span class='text-orange-600 font-bold'>[금일 조직 동향]</span> <b>LH·은행 3곳, 임대료 못 낸 위기가구에 4억5000만원 - 파이낸셜뉴스</b> 등 지역별 현안 해결을 위해 지자체-지역본부 간 실무 협의체 및 본부장 책임경영 강화.",
+        "systems": "<span class='text-yellow-600 font-bold'>[금일 시스템 동향]</span> HUG 보증 연계 저리 대출 시스템(<b>LH·금융기관, 생계위기 임차인 위해 4억5000만원 기탁 - 뉴시스</b>) 및 디지털 기반 사업관리 프로세스 고도화.",
+        "staff": "<span class='text-green-600 font-bold'>[금일 인력 동향]</span> 신도시 입주 지원 및 지자체 복합 현안(<b>LH, 퇴거 위기 몰린 임차인 돕는다… .금융기관과 4억5000만원 기부 - Chosunbiz</b>) 조율을 위한 현장 전문인력 역량 집중.",
+        "style": "<span class='text-blue-600 font-bold'>[금일 문화 동향]</span> 기관장 및 경영진이 지자체장과 직접 만나 현안을 논의(<b>LH, 퇴거 위기 몰린 임차인 돕는다… .금융기관과 4억5000만원 기부 - Chosunbiz</b>)하는 현장·소통 중심 리더십 발휘.",
+        "skills": "<span class='text-purple-600 font-bold'>[금일 핵심 역량]</span> 3기 신도시 최초 입주 단지 준공(<b>LH, 수도권 22곳 공공재개발⋯ “주택 공급 속도 높인다” - 국민일보</b>) 및 대규모 복합 금융·택지 개발을 완수하는 종합 사업관리 역량."
     },
     "vrio": {
-        "asis": "<b>[금일 포착된 현안]</b> 하남시-LH, 감일지구 주민 편의시설 확충 맞손 - 인천일보 등 지자체별 산적한 현안 요구 및 민간 건설사 자금난에 따른 공급 지연 우려",
-        "tobe": "<b>[금일 도출된 해법]</b> “65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스 등 정책금융 연계 지원 및 지자체장 직접 협의를 통한 사업 속도전 전개",
-        "comment": "오늘 보도된 <b>'LH, 자립준비청년·가정 밖 청소년 입주지원금 확대 - BBS 불교방송'</b> 및 <b>'“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스'</b> 이슈를 VRIO 관점에서 진단한 결과, LH의 <b>'정책금융 연계력'</b>과 <b>'3기 신도시 택지개발 실행력'</b>은 민간이 모방할 수 없는 <b>지속적 경쟁우위(O·O·O·O)</b> 자원임이 재확인되었습니다."
+        "asis": "<b>[금일 포착된 현안]</b> LH·은행 3곳, 임대료 못 낸 위기가구에 4억5000만원 - 파이낸셜뉴스 등 지자체별 산적한 현안 요구 및 민간 건설사 자금난에 따른 공급 지연 우려",
+        "tobe": "<b>[금일 도출된 해법]</b> LH·금융기관, 생계위기 임차인 위해 4억5000만원 기탁 - 뉴시스 등 정책금융 연계 지원 및 지자체장 직접 협의를 통한 사업 속도전 전개",
+        "comment": "오늘 보도된 <b>'LH, 수도권 22곳 공공재개발⋯ “주택 공급 속도 높인다” - 국민일보'</b> 및 <b>'LH·금융기관, 생계위기 임차인 위해 4억5000만원 기탁 - 뉴시스'</b> 이슈를 VRIO 관점에서 진단한 결과, LH의 <b>'정책금융 연계력'</b>과 <b>'3기 신도시 택지개발 실행력'</b>은 민간이 모방할 수 없는 <b>지속적 경쟁우위(O·O·O·O)</b> 자원임이 재확인되었습니다."
     },
     "keywords": [
         "#한국토지주택공사",
         "#3기신도시",
         "#공공주택_공급",
-        "#내년",
-        "#역대",
-        "#최대",
-        "#데이터",
         "#공급",
-        "#투자",
-        "#속도전"
+        "#대전",
+        "#보상",
+        "#8812가구",
+        "#죽동2·구성2",
+        "#생계위기",
+        "#임차인"
     ],
     "news_items": [
         {
-            "title": "LH, 도로공사 데이터안심구역서 미개방 데이터 제공 - 전기신문",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54eE1TQko5MnpxSE53amw3V2VPMjB6QTFoQnl1QXFoaTZEQkZrSUpPSThsTGxTZHd1c0JvLThBVVN2OTdpeDJkemZLVmotQWhmcmxTTVJmc1MySnpZSDBaV2JKcXZWb3RkY2RsTtIBcEFVX3lxTE9Hd3pkMVdNTlk2NlE3YmlDUzdJTnByYk9qNWxsQmhhZlVPOUJtN3RqOWhzT0NSOUlkTzl4dU1UbE9vYU9SdFV5UXdveG9lZTNmMm02RVVsaFVMcFBGQ2NhTklDU2xtRG5QSkJJZ2ozcTM?oc=5",
-            "snippet": "발행일시: Mon, 07 Dec 2026 02:03:02 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH·금융기관, 생계위기 임차인 위해 4억5000만원 기탁 - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oaWJLVEh2R0FoU202bGpDblNQME1Ob0x1T2xyYUp0dHVIbkJkeHVaNmtWTHZKeUIyUjg1OFAyaEhYVUNoT05SczZxdEg4YktVQjVKQmFBcXNfZkxyUVRWZ9IBeEFVX3lxTE5maEZCSzZCTllvR2FQUGF1ZTl0VVFsd2ZQeFFmLUU5cmlLQmpkYnowNFNrNFNxSXhhSXJCNF9HMWotYUNfeGlVbnY1cDRsSEFwamM1LVpQbkNwSFo1NFUzSjgtN1NxbnBUamt0R3h4d1ZDSHpuRjFCSQ?oc=5",
+            "snippet": "발행일시: Tue, 08 Dec 2026 06:54:50 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "하남시-LH, 감일지구 주민 편의시설 확충 맞손 - 인천일보",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92aUFfcDlCTk9MeWp1NU9SRUthTE1UWXB2ZWxBVXE3eDZoWHpnaGpVWUFKQldvUVBIdlk3SnBjcWpXay1QZDhFYW14V3JCVlFUMzVWNzFNelhoQ3E5WjFheVRzaHFSSElNajZTTkNpQ2k?oc=5",
-            "snippet": "발행일시: Mon, 07 Dec 2026 02:12:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 퇴거 위기 몰린 임차인 돕는다… .금융기관과 4억5000만원 기부 - Chosunbiz",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONlE4ZU5tTi1LcGRFdE1wX1BQeEpwZHZtb2lUdUxRMHJySEd5MkF4bG1XMzNGbFNtbGNjaFo4YnlGdU8wbzNRRmdBY0hsWnNwUmFNUU1XYUxjTVZBNHF4Vm8wdERuWEhwSlZPcFN4SHJoZDdIZHhkVWYyajlTZjVxNmNmT3N1TlZPZGJjeHJVQ0JxRE54bzBDX9IBrAFBVV95cUxNU0Fqdkp1bXhxYXhTQmJrRDE0RDZXTmlHdXNtaURDTE1ZZmhYWTI0Tk1iMzFEVVlQWWtsaS1qangxQ3hQU0VVbmh0OVVTSVN4LXJTRFF1eXdRdGRFZ2c3NGlHLWx3NFdSWTZXZ0tyYWd2a1d5RDZQLVY0NXNDN1VsLUszVEJaUVY2Z2tmSnNiTS1pRVA5RWV0V3FqX3NyU2pYTHYyelRHeFYxTEhv?oc=5",
+            "snippet": "발행일시: Tue, 08 Dec 2026 06:24:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH, 자립준비청년·가정 밖 청소년 입주지원금 확대 - BBS 불교방송",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNVkp4M240QjVobXdqODhQakNLSm5SYUFiMVczLVh1MU5jSWFaX2ZKV0dRWG8zMTdMdkY2ejhjWUlEQkZsZnlPUzNvRlF2dVlHTFAxNkNSV3JIUE8zclFuQlEwdlJ1Q01ubXBB?oc=5",
-            "snippet": "발행일시: Mon, 07 Dec 2026 01:26:33 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH·은행 3곳, 임대료 못 낸 위기가구에 4억5000만원 - 파이낸셜뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85eEdjcGY1cUNKb0dYcUxZZUlLbEdTOGZSNXNwc3IxTTlIOEFuM2dHYW1DSFZaNDcyTTBRRXRLRTJab1EyUVpfV2p4RnprdVVUeU94TGc0bTE0dw?oc=5",
+            "snippet": "발행일시: Tue, 08 Dec 2026 06:05:10 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "뇌물 받고 1급 자료 유출한 전 LH 직원…징역 8년 확정 - 매일경제 마켓",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WWGVWSVRBU1packpQYmpack4yd3JnYWJsdFI4UDNITFlOUWhVQUVfeGwyZC12WkZCZVdxQ0RyNVYwOUlnZXVlT2J5STlsY3AxVmc?oc=5",
-            "snippet": "발행일시: Mon, 07 Dec 2026 02:22:46 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "한국토지주택공사, 첫 공공AI진단 ‘거버넌스대상’ 영예 - 뉴스타운",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5landYMjl1MzNZbjlJTnpic1Qwa0FtWDBTckw1OXhhVHJiTTd3NmpTRzYzdkdUbHlOcGp0aTZXY0dhWnlnaGM2QkQ0aVdlOGRzeHBGdW0wTjF5UG1EdjhSN1VNR2REWDlweFFsaHln?oc=5",
+            "snippet": "발행일시: Mon, 07 Dec 2026 14:32:39 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH 경기북부, 의정부법조타운 898가구 첫 공공분양 공급 - 중부일보",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UX2lwZXg1VmxXdnkxUDJHWHJpcW5BS2FHZ1l5OTUyZEpfQ2RWRFhhdU82ZXlUVUEtbXhoYVoyRGZTWUVVckVHMlA3QjYyUkRsNS1vdjdscHp6blI0RVZ1bFBmcER6amMwNHlmS3I4aw?oc=5",
-            "snippet": "발행일시: Sun, 06 Dec 2026 07:59:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 책임 있는 AI 경영 인정…공공AI진단 거버넌스대상 수상 - 뉴시스",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwMGo2ZWhjTDl4ZEY0eFU3UkdxcjFpWjFwQkR3ckZhVUVCaTlUOGNLeFFpZjRydVpQcXNhUEUxX3ZHdHlESUdRMnFfX0JUUi1EX0lrd1cwbHZ2elJxdDhUVNIBeEFVX3lxTFBWSTVMOXdLaVdJbVEzNkp3Y2hHOUM1OXBIVms0QktmZUN1bVNSYnA4aFNJMVQzN0VkVTlzRjJfVHBzaFlvOFdxMkF0aVdudGFXTHpOY0dVWENlMGY0MXh4TEgxakJCRHhrYmE4cV9DbHd5b0xGSVdybA?oc=5",
+            "snippet": "발행일시: Mon, 07 Dec 2026 06:59:08 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH, 자립준비청년·가정 밖 청소년에 입주지원금 지원 - 머니투데이",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93ZWFlY1pfdG8wXzNoQktNOFptSW5FWTlJNkFVTkRxWkpRN2ExTUZJTEVhLWRjczBCbjYwTnRWUk10LXdrbmlQSWNOLTBmQ25mMkV1dWxXVmFjX3QxY3RFUWY5OUU1YXJ0MVHSAW9BVV95cUxPMEJIdFVDWklJdDhwaFVMODBvMVZmTms4QWpVOHFIcG9rT0tUX1RBcW5tM3oyNnRDbGZFLW81WmIzaVNlTnFTbVFCSWotV0VqRzgxa1pMQmZsSVF2Tk9rU09HSFZEOUZudWFvMHNoNTA?oc=5",
-            "snippet": "발행일시: Mon, 07 Dec 2026 00:46:40 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, ‘대한민국 공공AI진단’ 거버넌스대상 수상 - Chosunbiz",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWTlZeTBxSFY3YjVFQW9KSmtfRG9JanhJTUg2bFRMSGw1RmE5UngzeGZwbUNGWWxRdHVpTlJCMUxkVkhEbTd5ZkFIblp1eXg0Vlp6bklCa3BnVUZYU3RFTmlIY0VuaDhSX21rRWVhNHRyVXVMczFnbmpXelRIUnFVd0UyUDZFQk9hUXNoZmRkMll0ZTlWbWdpQ9IBrAFBVV95cUxNVWd6VVMwaTNtTk9KUF91YlM5ZWhJUWNnM1BTU2dzVUxGa0FwQWE0V2U5QkNOQmJfMEhRQUI2T282TzZ3azhMZnJmd0RKTUNOdmw0SWpGTnozc09zLWVHeXhmRlh1RnN2X2dMcUk1emJJNk4zRDJpUkRNbllFZW5FZDdjUl9ReDJXcFRtb0h5emhRVVdKODY4aF9WN0pXNUxBNUd4QTRFcTIwLVZH?oc=5",
+            "snippet": "발행일시: Mon, 07 Dec 2026 07:00:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "부산시, 에코델타시티·LH 취득세 83억원 추가 부과…도시공사·항만공사도 추징 - 주간한국",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wcDVqMUdpb0NaVnhoVXdRSWZncVhBR05CZlZTUkJtNHZ5VzI3NUxMOXZ1azJwNjZfcTNwRGQtUi1KSEFaVDJ0dC1aYzJ4YmVsU3pQNy1ULUxoT3NTNVdETmdzMWZEcTk5YmYwUkQySW_SAXRBVV95cUxOcnpmV2JLbktVdmFCc0xYc0lldnVKRjg5YkRMSk1KUmtQUW1WX0JwZ0wzVXJlWHdXSXJDU01yZXNVcHZGeXlDQTEzTUg4R1lPancycGNIX0piUTMzcjBiUW52SDhxWDBVYkdFQWJqOVBoeE5ONQ?oc=5",
-            "snippet": "발행일시: Mon, 07 Dec 2026 02:43:13 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 구리토평2 공공주택지구 보상 설명회 주민들 거센 반발 - 기호일보",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EZmRFN1dlQ05HMUJQaGNSVjZESXp0SGFPazZOdVdBQ1lMSDkzWnRSRkVQTnJLaXVSTVRXUC11Qlg3bHZfTGN1WHRfLUxsR3g4d3F4UDAyVXlOOG1WbHE0aFpuSi1Iem0wcGV0bklWUQ?oc=5",
+            "snippet": "발행일시: Tue, 08 Dec 2026 08:07:18 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH, 미개방 임대·관리비 데이터 개방 확대… 국민 주택·난방비 분석 개선 - Chosunbiz",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT2lnSGpTT1dzNHRGbkhPaWN0TzA5ZGI3Y1ZkdTRod1NoVkVMYlB2ZGNRaHZVeU0xYlg3S0IzYXFrS3lKYkp4cWFXWVZIWjVwRnVRV1FGVllKLUwybUVSR2V0VUVkQkE0N3dfSFNwM1ZmYjNjVGx3YWlyUDcybG9xa05lNkdrV1BJaVpoVklwem1jRGwxX29ZY9IBrAFBVV95cUxQWlg2V0tVWHY5NzJrN1NsaEd4OFVvNGYxT3RtbTd4Rm5sMVRVQVN5YTY4Q3lubl9aVk9SdHg5UFZqMmljaUxHOGJoWXFkUGJDVm5nUDJSODVnZExnM1RRVlZXZDJWUjVsVmhXTEdMOVVOMjBFLWplUnBkc1NkVkRaeFJ3cHhvclFUU0piM3AwZnFobHB0QUlZTE9PcHdxQ1pvUWJVYXZWZjBSdUFh?oc=5",
-            "snippet": "발행일시: Mon, 07 Dec 2026 00:08:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "서울 도심복합사업, LH·SH 나눠서 맡는다 - 서울경제",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mdzhzRnRMWjZiNkNwd3l5NE9MTHZDT0wzdEtFcXZEV0k0V2NNeGhDc1RTb3lUajYtNXVLWUNFWF95RW1HcTFhSjdhOE9uSWcxN0HSAVNBVV95cUxPYXNJS0NoT1dtTGI5cVZMMEJiV0IyNVpDZ0tqc19Yb3Y3OUlRVDZwUUJIblVYVDRQaWw4NkJFRnVQVGxuYjZkQkwwTUM4MXM3eFZ5cw?oc=5",
+            "snippet": "발행일시: Mon, 07 Dec 2026 08:57:25 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85dmJDNExMbEZhVlE3WDk0TWdRLVAyUVY4VVVUakU1dy1TRjhuOHdvdnN2R3hJQnlGUWJkaTYyMkZxSEx5eGw5ZGtuTDdPUUlYdC00OHo2ZkhZazgyeGJtMEc0cw?oc=5",
-            "snippet": "발행일시: Sat, 05 Dec 2026 21:00:07 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 수도권 22곳 공공재개발⋯ “주택 공급 속도 높인다” - 국민일보",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiTVRhUUxKdTJGUDFoZjhwaHJJcHJNMHo2c0EtXzlYU041QlpmY3RtcXZfVzVSQkJCdEdjUkF1Mk5RRTA5NkJkV1l5RGxldVN5LURrM3B6bnY?oc=5",
+            "snippet": "발행일시: Mon, 07 Dec 2026 15:10:32 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "지방 미분양 5만 가구 재돌파…가격 괴리에 CR리츠·LH '공회전' - 글로벌이코노믹",
-            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMm1HSl9idmlySXduMVZTRjhYeEtsMkxqUkVISV85VTFSYXNma0s1QXJkcWJJaXRfVmN5R09tVjdycHNLOVFfdXRCTEtONjlUUlJScXk3clVpOWw5V193Vzlmd3oyQlhpU05hMHFRdnFsT3B0dkNOeGZqVHZydktTSTE0ZjM?oc=5",
-            "snippet": "발행일시: Sun, 06 Dec 2026 23:26:26 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 임대주택 계약·관리비 데이터 개방 확대…민간 활용 지원 - 뉴스핌",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sSnZDNEZQTG9FVkxoSHVzRGsyQ044Uk5KdFFibjJMVnFUaExRT2RaYW5JUWJ3bE9vTFBmVEFMMmU5N09pVXhkRVl1WU9FRXAzRnhPM2NIX2tkdjN6?oc=5",
+            "snippet": "발행일시: Mon, 07 Dec 2026 06:08:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "한국토지주택공사(LH), 자립준비청년·가정 밖 청소년에 입주지원금 지원 - 국토일보",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRV1hudXZVYnhuZW43LUNHOUJHU1lSek1KMjRSZHpJdmE1aW5kb1dVYUo2OWdRWENNYVBsQnZmQzNwbkdUdDB4bTlDMVdRbl81aW81a3VkZGVqTko2aVJXRlY1RQ?oc=5",
-            "snippet": "발행일시: Mon, 07 Dec 2026 00:28:35 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "내연녀 오피스텔 관리비도 뇌물로…정보 유출 LH 전 직원 8년형 - 연합뉴스TV",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NSi1WVXdoREt0bkU3X1p4TEh6S2pLOTFRYk93U1U3MmMtRzJtY0ZNVmtla0ozTkVQcHpzMC1kZzVjX2t2WG1IMmt5d2JlcDVxSl93ZjZ0SDV6RW1HMUxiTWJ4TUNKWXc?oc=5",
+            "snippet": "발행일시: Mon, 07 Dec 2026 06:37:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH, 도로공사와 데이터 개방 협약…임대주택 계약자료 등 제공 - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kdWhEUG13RURGTkNnbWpheHBzSVZaTnNTUFZmNFdsUDZydXlkZEVjcU51aDloLXcxcXM2RFl4X2JubzlvYUxlNFUtZHgwSzhOdE40SDhFYmp1SHhQVDhIN9IBYEFVX3lxTE9kdWhEUG13RURGTkNnbWpheHBzSVZaTnNTUFZmNFdsUDZydXlkZEVjcU51aDloLXcxcXM2RFl4X2JubzlvYUxlNFUtZHgwSzhOdE40SDhFYmp1SHhQVDhINw?oc=5",
-            "snippet": "발행일시: Mon, 07 Dec 2026 00:28:17 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 대전죽동2·구성2구역 협의보상 착수…주택 8812가구 공급 - 뉴스1",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9henNkbG1tSkxfWUotNFJuWXI2ZV9hNFpUTDhXUDJBaFpkOHczbklJR3A1N2ZncGxHWmJPV0RTUERSLTBEVEUzVThSTTBKdVRkZEwtZ0taRXczaHpKU1lPeA?oc=5",
+            "snippet": "발행일시: Tue, 08 Dec 2026 04:47:55 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH, 내년 역대 최대 65조 투자 앞두고 총파업 위기 - 머니투데이",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EQ3AtVU14VnBjNDBud3BZYS1ycHBBamdtVUhHX2NpVWRVODNBWVNCZ2NSTjEzS1ltU3VpaVZHTUt3RVJhdHduTFh3ZEZPbFJET2Y2RVd4NkdPeTlMQ0tMVDdjNDctMFZyN1HSAW9BVV95cUxQaG1IREFVVzdPMTM0WVlMU0g5OEtGZ0QxWVVMZDF1SF9DVnR0VW5Ud2FET2U1SFZFX1VTWlp0NngxX2JpRkhUQ01ZLU85X0dTRUNlNHdZRmpFWllDWE9oLTFQNW5OM1pBekNIOVJNcFE?oc=5",
-            "snippet": "발행일시: Sun, 06 Dec 2026 21:08:33 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 자립준비청년 등 800명에 입주지원금…1인당 20만원 - 뉴스핌",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wWWpBQ09HZWdKTUtUOU1DbFpBeVZRYTdjMGFJaDBzYlVNRS13bGQ0YWZBR1k5Ym1FcnMwZzJVdEU0NXp1Q3VFbDdLWGFWdEpIN3REZ1RVQl81TDNQ?oc=5",
+            "snippet": "발행일시: Mon, 07 Dec 2026 06:07:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "한국토지주택공사(LH), 자립준비청년 및 가정 밖 청소년에 입주지원금 지원 - 경기경제신문",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zUGxXQ3gyLXJsNWM4T0gwaVdWVzdJcThhN2h4QkhDRFR0ZXJONThrQ055TFZXbEFNUDFRLWtYcmgzZWFaSEs1Q2h2YW53d2RBZ25BamJKYUFDWEdTMlF5eg?oc=5",
-            "snippet": "발행일시: Sun, 06 Dec 2026 23:59:14 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 의정부 우정지구 준주거·근생 12필지 공급 - 중부일보",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaSHUzaGpnbFU0aVM5QjBjcEtnQlVxbGRJZWNqYkFVaTViekR4MjVwWDNsd2F3c1NWLVVKNlNnYk53OVdVc1M3YUhSelRLWkc5bnQ2bXBEdnp6VnotSWZGWklweE5fT0JJRThpZ210TQ?oc=5",
+            "snippet": "발행일시: Mon, 07 Dec 2026 09:00:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH·한국도로공사, 미개방 데이터의 안전한 제공·활용 위한 협약 체결 - 헤럴드경제",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kSmEtNDRHWTNrM0RsSTNPMXJGcHplTmN2cktWa2hDMWhud2daSmNTNURmSGJnbThpUXhOcW9WVTRXVjktaF9GMUFfT3NTWEpKY050VU02dw?oc=5",
-            "snippet": "발행일시: Mon, 07 Dec 2026 00:07:11 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "한국토지주택공사(LH), 생계위기 임차인 지원 - 국토일보",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aY19jNENJRE5wUXJoTlR1VGZ2aDdROUN0eVQzckY3Y2VqSW5ESjRjaVJQbVNRd3JDU0tVWGdTdkJtMnNjcmJBUXJ5ajVSMS1EUnlpNWt3SXVmZ1NNVzFGOG81VQ?oc=5",
+            "snippet": "발행일시: Tue, 08 Dec 2026 06:38:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         }
     ],
     "raw_news_count": 35
