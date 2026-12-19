@@ -1,142 +1,142 @@
 {
-    "update_time": "2026-12-18 09:00",
+    "update_time": "2026-12-19 09:00",
     "summary": "오늘 오전 09:00 기준 총 35건의 방대한 LH 관련 최신 언론 보도를 심층 마이닝하여 8대 전략 분석 프레임워크 전체에 자동 반영했습니다.",
     "opportunities": [
-        "<b>[금일 보도 기회]</b> 한국토지주택공사, 중곡아파트 공공재건축 첫 인가…348세대 공급 - 뉴스타운 등 핵심 주택공급 및 브랜드 고급화 정책 가시화",
-        "<b>[금융·사업 기회]</b> 포항 주택시장 한파 속 LH 임대주택 37가구 일반매각 - 경북매일 통한 민간 건설사 참여 유인 및 공급 속도 제고",
+        "<b>[금일 보도 기회]</b> LH, 2030년까지 수도권에 전세임대주택 10만8천가구 공급 - 연합뉴스 등 핵심 주택공급 및 브랜드 고급화 정책 가시화",
+        "<b>[금융·사업 기회]</b> “65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스 통한 민간 건설사 참여 유인 및 공급 속도 제고",
         "<b>[기존 핵심 기회]</b> '9·7 주택공급 확대방안' 직접시행 전환 및 베트남 스마트시티 수출 본격화"
     ],
     "threats": [
-        "<b>[현안·갈등 요인]</b> 공공 건설현장 안전점수 올랐지만…LH·서울시 ‘매우 미흡’ - 쿠키뉴스 등 지자체·지역주민 요구사항 급증에 따른 사업 조율 부담",
+        "<b>[현안·갈등 요인]</b> 한국토지주택공사(LH),「국민이 바라는 전세임대주택」국민소통 토론회 개최 - dhns.co.kr 등 지자체·지역주민 요구사항 급증에 따른 사업 조율 부담",
         "<b>[재무 건전성 압박]</b> 부채 173.7조 원(230.8%) 돌파 및 2030년 372.8조 원 전망에 따른 재정 부담",
         "<b>[조직·원가 리스크]</b> '9·3 기능개혁안' 노사 갈등 및 원자재가 상승에 따른 공사비 증액 압박"
     ],
     "pest": {
-        "p": "<span class='px-2 py-0.5 bg-blue-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>한국토지주택공사, 중곡아파트 공공재건축 첫 인가…348세대 공급 - 뉴스타운</b> 관련 정부·지자체 주택공급 정책 기조 및 공공성 강화 요구 반영",
-        "e": "<span class='px-2 py-0.5 bg-emerald-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>포항 주택시장 한파 속 LH 임대주택 37가구 일반매각 - 경북매일</b> 등 부동산 PF·금리 여건 변화에 대응한 금융지원 및 사업비 조달 이슈 부각",
-        "s": "<span class='px-2 py-0.5 bg-orange-500 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>공공 건설현장 안전점수 올랐지만…LH·서울시 ‘매우 미흡’ - 쿠키뉴스</b> 등 입주민·지역사회의 정주여건 개선 및 공공주택 이미지 쇄신 요구 증대",
-        "t": "<span class='px-2 py-0.5 bg-purple-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>LH 출범 17년 만에 첫 총파업 기로…정부 주택공급 속도전 ‘빨간불’ - 에너지경제신문</b> 연계 스마트 시공·안전관리 및 디지털 청약 플랫폼 활용성 지속 확대"
+        "p": "<span class='px-2 py-0.5 bg-blue-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>LH, 2030년까지 수도권에 전세임대주택 10만8천가구 공급 - 연합뉴스</b> 관련 정부·지자체 주택공급 정책 기조 및 공공성 강화 요구 반영",
+        "e": "<span class='px-2 py-0.5 bg-emerald-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스</b> 등 부동산 PF·금리 여건 변화에 대응한 금융지원 및 사업비 조달 이슈 부각",
+        "s": "<span class='px-2 py-0.5 bg-orange-500 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>한국토지주택공사(LH),「국민이 바라는 전세임대주택」국민소통 토론회 개최 - dhns.co.kr</b> 등 입주민·지역사회의 정주여건 개선 및 공공주택 이미지 쇄신 요구 증대",
+        "t": "<span class='px-2 py-0.5 bg-purple-600 text-white text-xs font-bold rounded mr-1.5'>금일 이슈</span> <b>서한, 한국토지주택공사와 1202억9318만원 규모 아파트 건설공사 계약 - 디지털투데이</b> 연계 스마트 시공·안전관리 및 디지털 청약 플랫폼 활용성 지속 확대"
     },
     "swot": {
-        "s": "<span class='text-blue-600 font-bold'>[실시간 강점]</span> <b>한국토지주택공사, 중곡아파트 공공재건축 첫 인가…348세대 공급 - 뉴스타운</b> 보도에서 확인되듯 대규모 공공택지·신도시를 주도하는 독점적 사업 실행력",
-        "w": "<span class='text-red-600 font-bold'>[실시간 약점]</span> <b>\"통합이 해법이라더니\"…LH 노조, 조직 분리 추진에 총파업 경고 - 뉴스핌</b> 관련 대규모 정책사업 추진에 따른 선투자 부채 누적 및 조직 통제 부담",
-        "o": "<span class='text-emerald-600 font-bold'>[실시간 기회]</span> <b>포항 주택시장 한파 속 LH 임대주택 37가구 일반매각 - 경북매일</b> 등 유관기관(HUG·지자체) 협력을 통한 민간참여 활성화 및 공급 확대 여건 조성",
-        "t": "<span class='text-orange-600 font-bold'>[실시간 위협]</span> <b>공공 건설현장 안전점수 올랐지만…LH·서울시 ‘매우 미흡’ - 쿠키뉴스</b> 등 지자체별 10여 개 이상의 복합 현안 건의와 보상·인허가 지연 리스크"
+        "s": "<span class='text-blue-600 font-bold'>[실시간 강점]</span> <b>LH, 2030년까지 수도권에 전세임대주택 10만8천가구 공급 - 연합뉴스</b> 보도에서 확인되듯 대규모 공공택지·신도시를 주도하는 독점적 사업 실행력",
+        "w": "<span class='text-red-600 font-bold'>[실시간 약점]</span> <b>LH, 광명시흥 공공주택지구 혁신 아이디어 공모전 개최 - Chosunbiz</b> 관련 대규모 정책사업 추진에 따른 선투자 부채 누적 및 조직 통제 부담",
+        "o": "<span class='text-emerald-600 font-bold'>[실시간 기회]</span> <b>“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스</b> 등 유관기관(HUG·지자체) 협력을 통한 민간참여 활성화 및 공급 확대 여건 조성",
+        "t": "<span class='text-orange-600 font-bold'>[실시간 위협]</span> <b>한국토지주택공사(LH),「국민이 바라는 전세임대주택」국민소통 토론회 개최 - dhns.co.kr</b> 등 지자체별 10여 개 이상의 복합 현안 건의와 보상·인허가 지연 리스크"
     },
     "forces": {
-        "rivalry": "<span class='text-blue-700 font-bold'>[금일 동향 반영]</span> <b>한국토지주택공사, 중곡아파트 공공재건축 첫 인가…348세대 공급 - 뉴스타운</b> 사례처럼 공공단지 명칭 변경 및 고급화를 통해 민간 브랜드 아파트와의 경쟁력 격차 축소 추진 중.",
-        "entrants": "<span class='text-emerald-700 font-bold'>[금일 동향 반영]</span> <b>공공 건설현장 안전점수 올랐지만…LH·서울시 ‘매우 미흡’ - 쿠키뉴스</b> 등 대규모 신규 택지개발은 법적 수용권과 막대한 자본이 필수적이어서 민간 신규 진입은 여전히 불가능.",
-        "substitutes": "<span class='text-purple-700 font-bold'>[금일 동향 반영]</span> 민간 정비사업 위축 속에 3기 신도시 및 민간참여 공공주택(<b>포항 주택시장 한파 속 LH 임대주택 37가구 일반매각 - 경북매일</b>)이 핵심 주거 대안으로 부상.",
-        "buyers": "<span class='text-red-700 font-bold'>[금일 동향 반영]</span> <b>한국토지주택공사, 중곡아파트 공공재건축 첫 인가…348세대 공급 - 뉴스타운</b> 등 입주민들의 단지 네이밍·품질 향상 요구가 직접 반영될 만큼 수요자(국민·지자체) 교섭력이 극대화됨.",
-        "suppliers": "<span class='text-orange-700 font-bold'>[금일 동향 반영]</span> <b>포항 주택시장 한파 속 LH 임대주택 37가구 일반매각 - 경북매일</b> 등 민간 건설사의 자금조달(저리 대출 보증)을 지원하며 시공사 참여를 유도해야 하는 상황."
+        "rivalry": "<span class='text-blue-700 font-bold'>[금일 동향 반영]</span> <b>LH, 2030년까지 수도권에 전세임대주택 10만8천가구 공급 - 연합뉴스</b> 사례처럼 공공단지 명칭 변경 및 고급화를 통해 민간 브랜드 아파트와의 경쟁력 격차 축소 추진 중.",
+        "entrants": "<span class='text-emerald-700 font-bold'>[금일 동향 반영]</span> <b>한국토지주택공사(LH),「국민이 바라는 전세임대주택」국민소통 토론회 개최 - dhns.co.kr</b> 등 대규모 신규 택지개발은 법적 수용권과 막대한 자본이 필수적이어서 민간 신규 진입은 여전히 불가능.",
+        "substitutes": "<span class='text-purple-700 font-bold'>[금일 동향 반영]</span> 민간 정비사업 위축 속에 3기 신도시 및 민간참여 공공주택(<b>“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스</b>)이 핵심 주거 대안으로 부상.",
+        "buyers": "<span class='text-red-700 font-bold'>[금일 동향 반영]</span> <b>LH, 2030년까지 수도권에 전세임대주택 10만8천가구 공급 - 연합뉴스</b> 등 입주민들의 단지 네이밍·품질 향상 요구가 직접 반영될 만큼 수요자(국민·지자체) 교섭력이 극대화됨.",
+        "suppliers": "<span class='text-orange-700 font-bold'>[금일 동향 반영]</span> <b>“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스</b> 등 민간 건설사의 자금조달(저리 대출 보증)을 지원하며 시공사 참여를 유도해야 하는 상황."
     },
     "stakeholder": {
-        "gov": "<span class='text-red-700 font-bold'>[금일 뉴스 연동]</span> 국토부·HUG 등 유관기관과의 정책 공조(<b>포항 주택시장 한파 속 LH 임대주택 37가구 일반매각 - 경북매일</b>) 및 주택공급 목표 달성 독려 지속.",
-        "public": "<span class='text-blue-700 font-bold'>[금일 뉴스 연동]</span> 입주예정자 및 지자체(<b>공공 건설현장 안전점수 올랐지만…LH·서울시 ‘매우 미흡’ - 쿠키뉴스</b>)의 광역교통·택지개발 현안 건의가 집중되며 밀착 소통 요구 증대.",
-        "media": "<span class='text-gray-800 font-bold'>[금일 뉴스 연동]</span> 오늘 수집된 35건의 보도(<b>한국토지주택공사, 중곡아파트 공공재건축 첫 인가…348세대 공급 - 뉴스타운</b> 등)를 통해 사업 추진 속도 및 공공성 이행 여부를 상시 모니터링 중.",
-        "partner": "<span class='text-orange-800 font-bold'>[금일 뉴스 연동]</span> 민간참여 공공주택 금융지원(<b>포항 주택시장 한파 속 LH 임대주택 37가구 일반매각 - 경북매일</b>)에 따른 중견·대형 건설사의 사업 참여 관심도 제고."
+        "gov": "<span class='text-red-700 font-bold'>[금일 뉴스 연동]</span> 국토부·HUG 등 유관기관과의 정책 공조(<b>“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스</b>) 및 주택공급 목표 달성 독려 지속.",
+        "public": "<span class='text-blue-700 font-bold'>[금일 뉴스 연동]</span> 입주예정자 및 지자체(<b>한국토지주택공사(LH),「국민이 바라는 전세임대주택」국민소통 토론회 개최 - dhns.co.kr</b>)의 광역교통·택지개발 현안 건의가 집중되며 밀착 소통 요구 증대.",
+        "media": "<span class='text-gray-800 font-bold'>[금일 뉴스 연동]</span> 오늘 수집된 35건의 보도(<b>LH, 2030년까지 수도권에 전세임대주택 10만8천가구 공급 - 연합뉴스</b> 등)를 통해 사업 추진 속도 및 공공성 이행 여부를 상시 모니터링 중.",
+        "partner": "<span class='text-orange-800 font-bold'>[금일 뉴스 연동]</span> 민간참여 공공주택 금융지원(<b>“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스</b>)에 따른 중견·대형 건설사의 사업 참여 관심도 제고."
     },
     "seven_s": {
-        "shared": "<span class='text-yellow-300 font-bold'>[금일 이슈: 한국토지주택공사, 중곡아파트 공공재건축 첫 인가…348세대 공급 - 뉴스타운]</span> 기존의 획일적 '공공임대' 이미지를 탈피하고 입주민 자부심을 높이는 수요자 중심 주거가치 재정립.",
-        "strategy": "<span class='text-red-600 font-bold'>[금일 전략 동향]</span> <b>포항 주택시장 한파 속 LH 임대주택 37가구 일반매각 - 경북매일</b> 등 금융·보증 연계를 통한 민간참여 공공주택 공급 가속화 전략 가동.",
-        "structure": "<span class='text-orange-600 font-bold'>[금일 조직 동향]</span> <b>공공 건설현장 안전점수 올랐지만…LH·서울시 ‘매우 미흡’ - 쿠키뉴스</b> 등 지역별 현안 해결을 위해 지자체-지역본부 간 실무 협의체 및 본부장 책임경영 강화.",
-        "systems": "<span class='text-yellow-600 font-bold'>[금일 시스템 동향]</span> HUG 보증 연계 저리 대출 시스템(<b>포항 주택시장 한파 속 LH 임대주택 37가구 일반매각 - 경북매일</b>) 및 디지털 기반 사업관리 프로세스 고도화.",
-        "staff": "<span class='text-green-600 font-bold'>[금일 인력 동향]</span> 신도시 입주 지원 및 지자체 복합 현안(<b>\"통합이 해법이라더니\"…LH 노조, 조직 분리 추진에 총파업 경고 - 뉴스핌</b>) 조율을 위한 현장 전문인력 역량 집중.",
-        "style": "<span class='text-blue-600 font-bold'>[금일 문화 동향]</span> 기관장 및 경영진이 지자체장과 직접 만나 현안을 논의(<b>\"통합이 해법이라더니\"…LH 노조, 조직 분리 추진에 총파업 경고 - 뉴스핌</b>)하는 현장·소통 중심 리더십 발휘.",
-        "skills": "<span class='text-purple-600 font-bold'>[금일 핵심 역량]</span> 3기 신도시 최초 입주 단지 준공(<b>한국토지주택공사, 중곡아파트 공공재건축 첫 인가…348세대 공급 - 뉴스타운</b>) 및 대규모 복합 금융·택지 개발을 완수하는 종합 사업관리 역량."
+        "shared": "<span class='text-yellow-300 font-bold'>[금일 이슈: LH, 2030년까지 수도권에 전세임대주택 10만8천가구 공급 - 연합뉴스]</span> 기존의 획일적 '공공임대' 이미지를 탈피하고 입주민 자부심을 높이는 수요자 중심 주거가치 재정립.",
+        "strategy": "<span class='text-red-600 font-bold'>[금일 전략 동향]</span> <b>“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스</b> 등 금융·보증 연계를 통한 민간참여 공공주택 공급 가속화 전략 가동.",
+        "structure": "<span class='text-orange-600 font-bold'>[금일 조직 동향]</span> <b>한국토지주택공사(LH),「국민이 바라는 전세임대주택」국민소통 토론회 개최 - dhns.co.kr</b> 등 지역별 현안 해결을 위해 지자체-지역본부 간 실무 협의체 및 본부장 책임경영 강화.",
+        "systems": "<span class='text-yellow-600 font-bold'>[금일 시스템 동향]</span> HUG 보증 연계 저리 대출 시스템(<b>“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스</b>) 및 디지털 기반 사업관리 프로세스 고도화.",
+        "staff": "<span class='text-green-600 font-bold'>[금일 인력 동향]</span> 신도시 입주 지원 및 지자체 복합 현안(<b>LH, 광명시흥 공공주택지구 혁신 아이디어 공모전 개최 - Chosunbiz</b>) 조율을 위한 현장 전문인력 역량 집중.",
+        "style": "<span class='text-blue-600 font-bold'>[금일 문화 동향]</span> 기관장 및 경영진이 지자체장과 직접 만나 현안을 논의(<b>LH, 광명시흥 공공주택지구 혁신 아이디어 공모전 개최 - Chosunbiz</b>)하는 현장·소통 중심 리더십 발휘.",
+        "skills": "<span class='text-purple-600 font-bold'>[금일 핵심 역량]</span> 3기 신도시 최초 입주 단지 준공(<b>LH, 2030년까지 수도권에 전세임대주택 10만8천가구 공급 - 연합뉴스</b>) 및 대규모 복합 금융·택지 개발을 완수하는 종합 사업관리 역량."
     },
     "vrio": {
-        "asis": "<b>[금일 포착된 현안]</b> 공공 건설현장 안전점수 올랐지만…LH·서울시 ‘매우 미흡’ - 쿠키뉴스 등 지자체별 산적한 현안 요구 및 민간 건설사 자금난에 따른 공급 지연 우려",
-        "tobe": "<b>[금일 도출된 해법]</b> 포항 주택시장 한파 속 LH 임대주택 37가구 일반매각 - 경북매일 등 정책금융 연계 지원 및 지자체장 직접 협의를 통한 사업 속도전 전개",
-        "comment": "오늘 보도된 <b>'한국토지주택공사, 중곡아파트 공공재건축 첫 인가…348세대 공급 - 뉴스타운'</b> 및 <b>'포항 주택시장 한파 속 LH 임대주택 37가구 일반매각 - 경북매일'</b> 이슈를 VRIO 관점에서 진단한 결과, LH의 <b>'정책금융 연계력'</b>과 <b>'3기 신도시 택지개발 실행력'</b>은 민간이 모방할 수 없는 <b>지속적 경쟁우위(O·O·O·O)</b> 자원임이 재확인되었습니다."
+        "asis": "<b>[금일 포착된 현안]</b> 한국토지주택공사(LH),「국민이 바라는 전세임대주택」국민소통 토론회 개최 - dhns.co.kr 등 지자체별 산적한 현안 요구 및 민간 건설사 자금난에 따른 공급 지연 우려",
+        "tobe": "<b>[금일 도출된 해법]</b> “65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스 등 정책금융 연계 지원 및 지자체장 직접 협의를 통한 사업 속도전 전개",
+        "comment": "오늘 보도된 <b>'LH, 2030년까지 수도권에 전세임대주택 10만8천가구 공급 - 연합뉴스'</b> 및 <b>'“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스'</b> 이슈를 VRIO 관점에서 진단한 결과, LH의 <b>'정책금융 연계력'</b>과 <b>'3기 신도시 택지개발 실행력'</b>은 민간이 모방할 수 없는 <b>지속적 경쟁우위(O·O·O·O)</b> 자원임이 재확인되었습니다."
     },
     "keywords": [
         "#한국토지주택공사",
         "#3기신도시",
         "#공공주택_공급",
         "#공급",
-        "#중곡아파트",
-        "#공공재건축",
-        "#사업시행인가",
+        "#2030년까지",
+        "#전세임대주택",
         "#공공주택",
-        "#총파업",
-        "#주택공급"
+        "#전세임대",
+        "#사장",
+        "#한국토지주택공사(LH"
     ],
     "news_items": [
         {
-            "title": "중곡아파트 재건축 사업시행인가 확보…LH 공공재건축 첫 사례 - 연합뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XbVZhWlR1SDE5RXE2N1M1aXJza3ZVcTR6Yi1DZnhWMXpWTTBmUWFMZ3BCek1MMU53SkNZQ0p1QkxhOUxxZU1ZMWZQY0ViQXBiUDBfTUl1c2NXdTDSAWBBVV95cUxOT05MOTVZU1JJM0xkd2hOOTdoYlJKUzhNWlVHRmx1YVpsWkMwOGx0Q1FZbTNKc3Z6WmJpLXYyQWJ0Y2pOSjNNWGZVeGMySWNWT2UzRDBjT3pBcnNFVUtVWGc?oc=5",
-            "snippet": "발행일시: Thu, 17 Dec 2026 05:40:28 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 2030년까지 수도권에 전세임대주택 10만8천가구 공급 - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhU1JIdWhETks2cFA3OWpsa3NhQ2dmT25EX0V1YjdWUHZ6c2pjM2xNaE5rWWpDWlBqQUU3cHdIdGNoM2JQSHA1eWYzVWtzY2RTOFJadzFsVEEyVWvSAWBBVV95cUxQdTdzVjVHUGtTVmtkVXd3VkdpLUtoSnBzX1FiekRuWFp3Nmc4MzhiSTBCOS1STEdTd0pBeDU4aHB2dW1aM3dORFh6WkZaX1hIdERvQWhCelhwRF81cHhTRUw?oc=5",
+            "snippet": "발행일시: Fri, 18 Dec 2026 06:30:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "한국토지주택공사, 중곡아파트 공공재건축 첫 인가…348세대 공급 - 뉴스타운",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tVy1leGtZbGZpYUI5amZLTE54RnJBTmN1WklNOFNMYVN2eE1UUU55VUtmSTFWLXIxR2RqbnJtVmNuYjVRSkd1N3FTeDRtSDhkU2ZuTGRjbmx1Z3VhTXhfVi1jalRZYldja2lGTVNR?oc=5",
-            "snippet": "발행일시: Thu, 17 Dec 2026 15:05:54 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "[단독] 환경부·과천시는 사업장폐기물, LH는 건설폐기물… 공기업 LH 폐기물 분류 기준 무시 - 국제뉴스",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhY29lazlLeTI0QV9zeTdPX0k0bFpoU0hNN0l0T1VoVlQ5UE45bllCVW4zSEROR093ZWpCWXYzM0M5U0c3Q29JNjBEaXJmQUlkUTE5S3F3YkRzQWQwc2FPZTVuTURyOU1EUC1keE13?oc=5",
+            "snippet": "발행일시: Fri, 18 Dec 2026 10:05:54 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH, 광진구 중곡아파트 사업시행인가…공공재건축 첫 성과 - 동아일보",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHdWJYUm81NGdGT0REVXpsN0JQcTEzQ3pvX0tHdkJQck5zVFlqbVQ1Q3Q4cGxZWGMzbUlwM0c4SE1NU01ZbkJ2aGdST0lPaE96VmRhaWNRcXFqLWJPRHhPNTRDWC1CV045ZDdZVlBwQVM4bHJYeXfSAWZBVV95cUxONUI5aUZpYVF6SnNiTzFJOExCejBadm9HRkNYalpTSGZKYk8teU43NVNRdjNnREx5bHZwb3dJRnp0Ynd0dDBEbmFsYXI5MTZhZGg3OUI5Y2VLT19TNVE5NnM0dXB6Q2c?oc=5",
-            "snippet": "발행일시: Thu, 17 Dec 2026 06:07:35 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "한국토지주택공사(LH),「국민이 바라는 전세임대주택」국민소통 토론회 개최 - dhns.co.kr",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TQTNtTy1IRGtJSGlrM1F2T2dTb2VtQTZWTU51SXQ0X3JjQUloaFBHWTZWLTFUel83M1FaU2tsYzRGWlNMeGlqeEhfRUd6ZTFTQVNkWFFZcHp4RGNjcjI5dEdWMUZpUFU?oc=5",
+            "snippet": "발행일시: Fri, 18 Dec 2026 08:05:33 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH, 지방 5곳에 마을정비형 공공주택 404호 착공 - 전기신문",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14eGxxV3VFcUpBYkU1eFoxOVBKQkVrajdvUTUyUWtlbmRRTVp2cVd6NTFwVkdieVlqN0s2b01BcDRUVVBRUnp1QzVoQTIzdVhISkpBM1p2QTREU2JHd3B1MHpEODdjTU5wU2N2edIBcEFVX3lxTFBWRElmWnllNHRMVkdPV2lkbkRsWnAybkFfOUQ5c1A0RHBCYkRvS25DcFlnTWdhanVaZmJZbU5objc4dkpkbjEyNGt0T3pKcHVSN1Y5WlppbUdHX1dZam5yVU9wT1pqOUNWVTRtcHdacG8?oc=5",
-            "snippet": "발행일시: Thu, 17 Dec 2026 02:21:38 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "서한, 한국토지주택공사와 1202억9318만원 규모 아파트 건설공사 계약 - 디지털투데이",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLM1RKTHFqcEc2S19tTTQzazZOMXA0X0pYZnZBTVJUMFg4REtfb3RLODVOZnVIX3pyVEdzSmpxa2hheVk1bDJ1LThIQzBRek91T25ZS0lwZ2Q1d0tXd3FzeVVUQmhBQXZKLXZnby10Mk45MlVhYVZtUHJVYw?oc=5",
+            "snippet": "발행일시: Fri, 18 Dec 2026 09:32:10 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH 출범 17년 만에 첫 총파업 기로…정부 주택공급 속도전 ‘빨간불’ - 에너지경제신문",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TVlh6V0dURGo2ZFNzbV84X2JUSWZQU0pGbjNLSFYwejVmcDNST2Rmc0pJMjYzbnlkTzA4ekstdDR6SGE2MU13VEZlcGNzYnR2ZUJfREJySlNmRmM?oc=5",
-            "snippet": "발행일시: Thu, 17 Dec 2026 04:20:05 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 제천서부 공공임대주택 42호 공급 - 충청매일",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YQVlySmJnaWlnQjIwN0gtN3hIS2RVMXptb0F1OHVwMEo5bjZhaUtIYVRWbUtTdC1VRkcxNlZZUmpaci1DbUt6MmdES2hzMlBTX0xrWXU2NDV1WDNrNnVWOC1wa21TWlpkNHc?oc=5",
+            "snippet": "발행일시: Wed, 09 Dec 2026 08:00:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "\"통합이 해법이라더니\"…LH 노조, 조직 분리 추진에 총파업 경고 - 뉴스핌",
-            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSFdfN2hTb3dxT3FBcDR3NmV6bFE5dW1YdmNmRGhSeDNFNkNNSEhIVlpPUDNiOG9ObHYwSklUbVpTNW9kOUtheHc5TWpVaUc4WnZ6LVk2TWQtWmlD?oc=5",
-            "snippet": "발행일시: Thu, 17 Dec 2026 02:11:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "“65조 투자하겠다는데”…총파업 기로서 흔들리는 LH - 쿠키뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85dmJDNExMbEZhVlE3WDk0TWdRLVAyUVY4VVVUakU1dy1TRjhuOHdvdnN2R3hJQnlGUWJkaTYyMkZxSEx5eGw5ZGtuTDdPUUlYdC00OHo2ZkhZazgyeGJtMEc0cw?oc=5",
+            "snippet": "발행일시: Sun, 06 Dec 2026 08:00:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "빚더미 LH, 내년엔 숨통 트이나…경평 부담 덜었지만 조직분리 숙제 - 마켓인",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wVnR0aGRvaUVpQ1JPSUlXcDdoeFR4NDZDMlNtNkJUNlJPQnBJZmtFSHFTRHd6RG9wdDY5eFJEamwtQVNPT0wxRVZZbUVGZ19wOUZnSjY0UkpTN3k0ZXFacE5XZ3Y0WXBpQkIweEh1UHJDQUE?oc=5",
-            "snippet": "발행일시: Wed, 16 Dec 2026 05:58:46 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH·iH, 검단 땅 팔아 1조 벌어…문화시설 ‘쥐꼬리’ [집중취재] - 경기일보",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzZjVtV3dRb0dldm9Ca09iZUQ2ZDhNYnVCaW55OFBZYlVrT2IzVzNPUThBbjlmbnNydmJRZG51bkI0aDNOcVFnRENieTFsdVpXcjlKLXFKVGt2cGs?oc=5",
+            "snippet": "발행일시: Wed, 09 Dec 2026 08:00:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH, 공공데이터 품질 최우수기관 인증 획득 - 뉴시스",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1STlZGbUJOaUx2UmdESDRjMTVVRks2WXBTYTFxODNUaWlrR0JnX05VbkZPUTFMNXNWa2xZdTRWNUZ6ZGc1TWxULXd5cE43RE9RcWIxUnJ4eWtpd0x5bXh2VtIBeEFVX3lxTE41M3FnS3poM0pvLW9PSTlUdC1hWVFlWmxJVDdteWpYR3lZMTdCUWxQc0xXNG1TSGI1M2RYTGFNWFBteHIzYXlFblJDME9Mc3Y4cDhrQ3VJaUdaanNhaWtQOEVQNmNMUUJGTVBWZjRhQUl0cVljUWU4Vw?oc=5",
-            "snippet": "발행일시: Thu, 17 Dec 2026 04:59:25 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "한국토지주택공사(LH), 마을정비형 공공주택 404호 건설 - 국토일보",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mN2dkeUlLcmFYS1FIbkRmRmxqWHdYc0pKSGJSekd1YUR2VjRqY3N6M1JQblZHZnlmODJ6WWhUR2NXbm9WYm1NODZFbXZSV3JZeDY0NGt0SFV2alptZTIzdEh2dw?oc=5",
+            "snippet": "발행일시: Wed, 16 Dec 2026 23:26:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH, 공공데이터 품질인증 '최우수' 획득…데이터 339종 개방 - 이투데이",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uUXBGaFJXZ0hjclFBYy1iaXZEOTJOM2JUcDdwcUNoaEZzcGhZVkZoc3Q3TVJVZllDTG9Db1E0RXJHdEprbTdCcUZxTkNsaDIzazlHQg?oc=5",
-            "snippet": "발행일시: Thu, 17 Dec 2026 00:47:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "한국토지주택공사(LH), 광진구 중곡아파트 공공재건축 사업시행인가 확보...사업 본격화 - 세계환경신문",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tZl9Td2NqTGZEU0tocWJIQkhFZlpSNlNWVFcxNWNRVGZUWk5qSllXNTBmQk9hdF84TWJ1TmxIZ1lfc2FxVWR4TXVjR0ppRDljM2h5LXJfOFFvQUZZakNz?oc=5",
+            "snippet": "발행일시: Thu, 17 Dec 2026 07:01:14 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH, ‘공공데이터 품질인증’ 최우수기관…“서비스 개선 활용 힘쓸 것” - 중부일보",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NV2ZkU2ZMMDY3WU5tQS16UVhpRUFkOGd2bUFCdnBXMHd2Njdnbi1JOFJtTW1KRUVNZ0xHaGUyVk1TdlBlQUNtOFdndWZqNTVkckJ3UkN5NlFyeUtuT0J1UDk2Nk1YWFdMTXZJVFZUcw?oc=5",
-            "snippet": "발행일시: Thu, 17 Dec 2026 07:53:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 공공주택 신속 공급 위해 소방청과 간담회 - FPN-소방방재신문",
+            "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE43REk4dlFiakY1OFB1QV80bEFRdTMzUzNtdUtTWl95R0VUSldXblpBTGdQOHBIUDZGVFA1ZXIwUnlxXzhtaHc?oc=5",
+            "snippet": "발행일시: Fri, 18 Dec 2026 11:07:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "LH, AI 전담조직 정규화…1급 'AI혁신처'로 격상 - 연합인포맥스",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HNEd0cENEeTlUcjBvWld0WndMa0ZLSTMtWElOT0hKam43WUdXaGVCRU1ZVGhIaEcySmpFcThXRmN5NzdWbnZMa0Zya0l5SFlEcmJhX2VLZUVtTEZNTVA1akVnSnR3MTI1cDNtY1d6Qk4?oc=5",
-            "snippet": "발행일시: Thu, 17 Dec 2026 23:29:14 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "李대통령, LH 전세임대 공급 보도에 \"실행할 수 있는 것만 발표 지시\" - 머니투데이",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZQWFpVl9WOG1hSm5IVXJvZmdBTmMtWWllUGxLUFNuYTNURjBMaVl4MVhGX0JRMzY3THFMaDMyU3dEVkNxMkpqZGxpYlNfVS1tN1BoUXRYblg2NzE2Q054ZkN0OTZucV82bTNHddIBckFVX3lxTFBEaUswcTluNE9tQ3JVWmIxdXJ2UEttWXlVa0EzbVJWLXE1bkdJdXhJWGNOdmF6MFdRRFhWQ1dGVEFrTzJicDFKTFA0WTZER2k5bEJQQXpSRTlpOXZPYWpfYlIwcXFXeW40N2IyRUEtWWxhdw?oc=5",
+            "snippet": "발행일시: Fri, 18 Dec 2026 19:27:17 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "포항 주택시장 한파 속 LH 임대주택 37가구 일반매각 - 경북매일",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOMDdqb0RlaHRaQ2ZhZXJiVDY3Y09fbzlveURXZHR0TzM4c2RPc29iVUQ4WmRTcGFsMXlGNFdENDdReENpNEowZ1lwbTFyd1dfY3V1Q2t3bG13dw?oc=5",
-            "snippet": "발행일시: Thu, 17 Dec 2026 01:10:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 2030년까지 전세임대 19만가구 공급…AI로 심사기간 단축 - 이데일리",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZk1mbXUtOHFRM3hTRElaLTVMLXRPS2VrMEdvS1RyQy1fM2wtV2hqRFhiX2F3dnl0aDdzX245VE5DN1BpdEg3bFhXWlJhZVlUXzNrR3dLOTE0RmxfeVg0UmNjLTh3WkNSTkl1SjBTVG9fR0xyWUItYXllVERUbF9YYQ?oc=5",
+            "snippet": "발행일시: Fri, 18 Dec 2026 08:18:32 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "[공기업 진단] LH 주택공급 속도전… 수급 불균형 해소 과제 - 천지일보",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MM1ZDcWdMME5GTnZHM2lXN0hOSk9GX2FUM0k1dXBOc1dmMmljR3V5SVJWZU5hRFV3enVqSldpMlpSeW9qVG9EbmpocEhYeVJoMkdGc01XcXh2UmRRc096RkhidHNQVXdRRGc?oc=5",
-            "snippet": "발행일시: Thu, 17 Dec 2026 22:00:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 광명시흥 공공주택지구 혁신 아이디어 공모전 개최 - Chosunbiz",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX2w0Y3B2Z1NyMjRuOGw3VERsVVpHTFg1emFLdnp5WlJJaFloWDAtM1JrU1Q3WXNhLTV6VU5UMVk1ODNKZlNBTzZ1VW01TDhLeHk1akNwaElDNE5Sdk9rT3hDczNfeXF5ZS1nMW5FVjdwdjdFZi1wdVNUelk0SHE2ZTYzMlhfcWFyQzdvLWY2UWlIbGxjb2x2b9IBrAFBVV95cUxNQU1sUXF5U2l3UGlEVm9KRS1RQXI0U1hPZUg0MVJ6OE9KU1BQczVSMWR4YU12djRRUTR2dndGOVVuZHBycWMtYXlGTTd1Z2RoMm1fYXVCWFlsS2FDMEFybmRsbXFpcklGY1JyN01veDllbHBjY3JKdUIzN1BwZm9rSTlkUkNtSzRodVVBQnNhdjRia25uUkhkWmZ6OWtNVGlxZUdQbUN3YWVjTzBf?oc=5",
+            "snippet": "발행일시: Fri, 11 Dec 2026 00:06:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "공공 건설현장 안전점수 올랐지만…LH·서울시 ‘매우 미흡’ - 쿠키뉴스",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uVmVEd1NUYTF4bktHM2tIT3k3ejA1ZE9nVXZLRGU3TGVlMEhZQnl2WUtKQ0x0RXVWbFlzS1F5YjVQYThWb2p6MmtvOFZJUVV2czhCVFFIX2loMWlhbklRUHZGWQ?oc=5",
-            "snippet": "발행일시: Thu, 17 Dec 2026 01:18:01 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "한국토지주택공사, 마을정비형 공공주택 5곳 404호 착공 - 글로벌뉴스통신GNA",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tZXI3bGJFcnJ5NnlVNHE0ZlBiNzVGOS1ydlY2ZmxFekFaeTNhRDdyZVBnZzdSaDlWYlFPakpYbXdBQmJ3UldTSU11VUN2NHZxb3h0Q0NPR1FhTjBOcGUtZVVsUzVuVTFLWWlwY3dhdFRIY19x?oc=5",
+            "snippet": "발행일시: Thu, 17 Dec 2026 06:45:09 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         },
         {
-            "title": "달성군, 대구시ㆍLH와 ‘대구교도소 후적지 개발’ 업무협약 체결 - 이투데이",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mRTgtX1VkV01qQlRWRVdJVVkwWXo0RmQzT0ZfUkZzSWdsV1RxMzNIUmpORmNTUi1vTDhiOGtuLUtJUFBZZGtqOTNZZWVuRm4zYlkzSw?oc=5",
-            "snippet": "발행일시: Wed, 16 Dec 2026 23:33:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
+            "title": "LH, 1기 신도시 선도지구 군포 산본 11구역 시공자 선정 착수 - 연합뉴스",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54QThucG9KZ0NURFRpekxURkhqX2hkcWo2b2RuM0p3bTdvZFhFZXJfeDFrMXhFT1J3U01mMmRwcW5KcUJVbTdYU2ZSSktwblg0N191bXpUampGTEXSAWBBVV95cUxNWnozUnUxWE1zOGtySEJDOGtTbk1MT0E5X3pQR2dqRm11TU5UR0NDX0wySXhPWFJYWl9ESGRBcEhLajNCSG53ZW1faHhCc1VuZVAyMlBxMDl3MHVza2ExREI?oc=5",
+            "snippet": "발행일시: Mon, 30 Nov 2026 08:00:00 GMT | 키워드 [한국토지주택공사] 관련 실시간 주요 언론 보도입니다."
         }
     ],
     "raw_news_count": 35
